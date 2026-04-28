@@ -1,0 +1,2831 @@
+id_ator|nome
+-------|----
+13|ministerio do desenvolvimento regional -mdr
+16|associação dos apicultores, meliponicultores e preservadores do meio ambiente de são benedito – apimasb
+17|associação dos apicultores de crateus-apicrat
+18|coperaft
+20|asapi - associação dos apicultores de pedra branca
+22|amapca
+23|associação dos apicultores de crateus-apicrat
+24|ybi-ira
+25|associação dos apicultores de ipaporanga
+26|secretaria do desenvolvimento agrário do estado do ceará
+27|associação dos apicultores de ipaporanga
+29|ifpa - instituto federal de educacao,ciencia e tecnologia do para
+31|associação dos produtores rurais do pa castanheira
+34|acece
+36|julia da silva
+37|instituto avaliacao
+39|emilson costa moreira filho
+40|banco do nordeste 
+41|francisca thais bezerra de moura ferro
+43|ifce - instituto federal do ceara - reitoria
+44|prefeitura municipal de tauá
+45|emplanta
+46|secretaria do desenvolvimento agrário do estado do ceará
+47|kennedy vieira loiola custódio 
+49|instituto federal de educação, ciência e tecnologia do ceará - campus boa viagem
+50|sebrae
+51|sebrae
+52|antonio avelino viana de oliveira 
+53|ângelo marcos sousa gomes
+55|ata 
+56|wandemberg gomes costa
+57|jeania gomes
+58|associação dos apicultores e meliponicultores do município de ipueiras 
+59|ata 
+60|maria angela cassimiro 
+61|akc - associação kalunga de cavalcante
+62|paulo airton de macedo e silva
+63|oneci moreira de sousa 
+64|federção da apicultura do ceara
+67|raimundo bernardino de souza
+68|cooperboa
+69|apiboa
+71|ucamepa 
+72|associacao dos apicultores e agricultores de nova russas maos unidas
+73|associacao dos apicultores e agricultores de nova russas maos unidas
+74|neirivan de sousa cunha
+75|reginaldo da silva nascimento
+77|duetsystems ltda
+78|ministerio do desenvolvimento regional -mdr
+79|ifpa - instituto federal de educacao,ciencia e tecnologia do para
+80|ministerio do desenvolvimento regional -mdr
+81|associacao dos apicultores e agricultores de nova russas maos unidas
+82|associacao dos apicultores e agricultores de nova russas maos unidas
+83|100% amazonia
+84|eliezio lopes loiolas
+85|valderme sobrinho de sousa
+86|manoel bonfim alves
+87|francisco neto ferreira
+88|josé alves camelo
+89|antonieta pedro da silva
+94|antônio josé da silva lima
+95|arlindo alves nunes
+96|rafael de sousa moura filho
+97|cacauway
+98|ministerio do desenvolvimento regional -mdr
+99|inforbrasília desenvolvimento e turismo
+100|ismael rodrigues de carvalho
+101|juracy da silva fernandes
+102|joão francisco do nascimento
+103|francisco antônio da costa lima
+104|agostinho ribeiro da silva
+105|paulo césar nascimento oliveira 
+106|luciano barbosa de sousa
+107|joão batista barbosa de sousa
+108|armando gomes da silva
+109|osmar gomes da silva
+110|ministerio do desenvolvimento regional -mdr
+111|antonio cícero isaias da silva
+112|francisco jonas gomes da silva
+113|aldenir matos da silva
+114|dcaa - universidade estadual de santa cruz
+115|federção da apicultura do ceara
+117|bnb
+118|usuario testador 01
+120|coopemapi
+121|ima
+122|ima
+123|associação pontense de apicultores
+124|unimontes
+125|associação pontense de apicultores
+126|apiboc
+127|universidade estadual de montes claros _ unimontes
+128|apifrut - associacao dos apicultores e produtores de frutos e sementes do cerrado de icarai de minas
+129|carpil
+130|carpil
+131|carpil
+133|ministerio desenvolvimento regional
+134|ministerio desenvolvimento regional
+135|secretaria de ciencia e tecnologia
+136|sucesu-soc. dos usuarios de inform e telecom da paraiba
+138|antônio idalcir rodrigues de oliveira 
+139|antônio oliveira de araújo 
+140|antônio vieira da silva 
+141|francisco aparecido da silva 
+142|francisco vicente de lima 
+143|luiz cleuto de sousa 
+144|raimundo da silva barros
+145|antônio alves de araújo 
+146|antônio joaquim ricarte monteiro 
+147|carlos daniel alves sousa 
+148|domingos nunes vieira
+149|fábio teixeira de araújo 
+150|francisco elivelton noroes oliveira
+151|francisco sávio sousa da silva 
+152|joão emerson de lima
+153|josé benevenuto pereira 
+154|manoel alves fernandes 
+155|zulmira alves de oliveira 
+156|sebastião martins da silva
+157|sebastião martins da silva
+158|paulo roberto castro de melo
+159|aldair martins da silva
+160|antônio regino machado farias
+161|aderson  de araújo farias
+162|antônio acácio de sousa abreu
+163|emanoel valterlan de souza macedo 
+164|antônio rodrigues magalhães 
+165|afonso firmo de aragão
+166|antônio genésio de moraes
+167|fernando morais de brito
+168|josé rodrigues de paiva
+169|renato gomes duarte
+170|luiz carlos de mesquita 
+171|felix gomes neto
+172|antonio janiel costa
+173|antonio janiel costa
+174|antônio luiz gomes batista
+175|antônio luiz gomes
+176|antônio nielton gonçalves belo
+177|antônio nunes dos anjos
+178|antônio pereira alves
+179|cícero antônio marques paiva
+180|sebastião mesquita sousa 
+181|antônio quirino de oliveira
+182|edison sousa lima
+183|francisco alves ferreira vale
+184|francisco cordeiro de araújo 
+185|francisco michel do nascimento 
+186|francisco mota de macedo 
+187|antônio francisco alves de paula
+188|francisco ricardo lima
+189|geraldo costa belo
+190|ielison alves farias
+191|izaias bezerra bonfim
+192|josé nilselene vieira martins
+193|marcelo henrique martins magalhaes
+194|felix gomes neto
+195|antonieta pedro da silva
+196|antonio eliezio pereira oliveira
+197|antonio martins rodrigues
+198|antonio rodrigues da silva
+199|benes cleiton oliveira martins
+200|eliezio lopes loiolas
+201|erivaldo lopes loiola
+202|francisco antonio bezerra de araujo
+203|francisco de assis de sousa
+204|francisco de assis de sousa
+205|francisco antonio de souza aragao
+206|francisco ismael da silva martins
+207|francisco juarez severino de oliveira
+208|francisco neto ferreira
+209|francisco neto ferreira
+210|francisco neurimar marques de carvalho
+211|francisco pedro da silva
+212|ismael rodrigues de carvalho
+213|joão francisco do nascimento
+214|joao paulo lima mendes
+215|joao pinto sobrinho 
+216|josé rian olivieira costa
+217|joao soares de oliveira
+218|josé alves camelo
+219|luiz pinheiro de sousa
+220|jose bonifacio avelino
+221|josé marques da silva
+222|pedro nóbrega de freitas 
+223|luciano farias ferreira
+224|francisco antônio da costa lima
+225|manoel bonfim alves
+226|neirivan de sousa cunha
+227|rafael de sousa moura filho
+228|valderme sobrinho de sousa
+229|vicente pinto de carvalho neto
+230|abel helder da silva camelo
+231|antonio cristiano lima pareira da luz
+232|antonio ferreira de sousa
+233|antonio ivo peres ferreira
+234|antonio marques santana
+235|carlos alberto veras machado
+236|cezario jose de morais
+237|cleiton teixeira da silva
+238|clenio teixeira da silva
+239|jerri adriano monte de oliveira
+240|josé pereira de alencar
+241|helenio veras rodrigues
+242|expedito ferreira de andrade
+243|francisco ailson de oliveira lima
+244|francisco alex veras zuza
+245|francisco alves soares
+246|francisco antonio martins de oliveira
+247|francisco carlos da silva lima
+248|francisco edvan rodrigues do nascimento
+249|francisco garcia do nascimento
+250|genilson evangelista da silva
+251|ismael rodrigues da silva
+252|joaquim do vale pinto
+253|jose nazareno martins
+254|jose osmar pereira
+255|jose rodrigues da silva
+256|jose vinicius rodrigues pereira
+257|lucilane veras da slva
+258|luiz silva lima
+259|manoel gomes evangelista neto
+260|natanael lourenço de lima
+261|pedro vieira da silva
+262|adail marques de sousa
+263|antonio luis da silva
+264|antonio mauricio fernandes de silva
+265|antonio nilson de sousa ribeiro
+266|antonio wilson melo de oliveira
+267|claudiana pontes de carvalho silva
+268|deuzamar lima chagas
+269|emanuel barros de araujo
+270|erivan alves rodrigues
+271|francisco de assis gomes
+272|francisco mario moura de sousa
+273|francisco mikaelson ferreira carvalho
+274|jose filho rodrigues de sousa
+275|jose gilson amancio galdino
+276|jose inacio de azevedo
+277|jose milton ribeiro
+278|jose roberto ribeiro
+279|luis rodrigues do nascimento
+280|manuel anacleto leitão
+281|ozeneide veras de sousa
+282|rafael rodrigues da silva
+283|raimundo bezerra de sousa
+284|josé evangelista de sousa
+285|vitória izidio dos santos oliveira
+286|manuel alves de sousa
+287|francisco aldevane de oliveira alves
+288|francisco fausto da silva rodrigues
+289|antonio valderi de andrade sales
+290|alexandre chaves de oliveira
+291|antonio araújo melo
+292|antonio francisco de araújo
+293|antonio rodrigues neto
+294|atevaldo alves sousa
+295|erivaldo soares da silva
+296|expedito josé martins ferreira
+297|francisco das chagas alves gomes
+298|antonio marcos martins
+299|domingo feli pereira
+300|antonio daniel da silva
+301|antonio daniel da silva
+302|francisco evaldo ferreira barroso
+303|gerriadriano rodrigues martins
+304|gutenberg lira silva
+305|josé lindemberg lira silva
+306|josé lira da silva
+307|lucas de sousa lira
+308|maurício beserra de sousa
+309|paulo roberto da silva
+310|raimundo nonato bezerra de araújo
+311|vinicius galvão de souza 
+312|daniel campos da silva
+313|gonçalo araujo sousa
+314|francisco claudecir araujo de sousa
+315|francisco jose rodrigues vieira
+316|antonio carlos albano de lima
+317|agostinho ribeiro da silva
+318|aldenir matos da silva
+319|antonio franco da silva
+320|antonio maciel gomes de oliveira
+321|antonio rodrigues da silva
+322|armando gomes da silva
+323|cícero batista isaias da silva
+324|francisco das chagas da silva barroso
+325|francisco jonas gomes da silva
+326|joão acrisio segundo de sousa
+327|joão batista barbosa de sousa
+328|joão bezerra lima
+329|joão evangelista da silveira junior
+330|jonathan emanuel de brito
+331|josé leandro gomes do nascimento
+332|luciano barbosa de sousa
+333|osmar gomes da silva
+334|otacilio barbosa de sousa 
+335|paulo césar nascimento oliveira 
+336|raimundo honorio da silva
+337|valdenia cavalcante costa
+338|josé erivaldo amancio de oliveira
+339|antonia de maria vieira da silva
+340|antônio alves moreira 
+341|antônio júnior goncalves vieira
+342|antônio erivaldo oliveira da silva
+343|eriva pereira moreno
+344|erivaldo do nascimento da silva
+345|francisco chagas chaves da silva
+346|francisco diassis sales
+347|francisco ferreira leite
+348|ivan lopes de macedo
+349|domingo feli pereira
+350|jeania gomes
+351|joão bezerra bonfim
+352|joão bezerra bonfim
+353|joão francisco da silva
+354|josé amancio costa
+355|josé antunes araújo 
+356|josé hélio de araújo 
+357|josé morais de araújo 
+359|josé neto gonçalves vieira
+360|luís gonçalves de sousa 
+361|maria gonçalves da silva
+362|orimar carlos de menezes 
+363|raimunda vandelancia freire sousa
+364|valdeci ferreira da silva
+365|raimundo silvano vieira damaceno
+366|josé oseias bezerra de oliveira
+368|josé oseias bezerra de oliveira
+369|antonio de sousa farias
+370|francisco claudenir araujo de sousa
+371|marcos antonio soares da silva
+372|jose raimundo rodrigues da silva
+373|izael agapto da silva
+374|carlos daniel gomes da silva
+375|dorismar morais da silva
+376|francisco emerson vieira da costa
+377|jorge veras lima
+378|antonio auritele soares portela
+379|manoel ivanildo de morais
+380|arimateia albano de morais
+381|raimundo veras lima
+382|antonio de melo neto 
+383|antonio pucino dos santos
+384|enoilson vieira nonato
+385|francisco benival ferreira dos santos
+386|francisco leite da silva
+387|geneildo fernandes dos santos
+388|josé milton de oliveira
+389|marcelo adonias do nascimento
+390|osvaldina pedro de oliveira
+391|sebastiao pereira neto
+392|valdinar goncalves dos santos
+393|aniceas pereira martins
+394|antonio danilo noronha aguiar
+395|aristides pereira da costa 
+396|idalmir gomes lima
+397|ivan jose da silva
+398|jeova pires noronha
+399|joaquim leonardo da silva filho
+400|jose wilson mota
+401|luiz alves lucas
+402|matheus rolim lima
+403|olivio soares de andrade 
+404|raimundo nonato cesário 
+405|valdenor jose da costa
+406|amancio bispo de aquino
+407|antonia eliane carlos rodrigues marques
+408|antonia ferreira de araujo
+409|antonio adaildo de sousa correia
+410|antônio cesar souza batista
+411|antonio manuel matias teles
+412|denis henrique oliveira silva
+413|eliana ferreira araujo
+414|emidia euclides do nascimento 
+415|ernesto ribeiro de araújo 
+416|felipe rodrigues araújo 
+417|francisco batista ferreira
+418|francisco charles de lima araújo 
+419|francisco lopes simao
+420|ivanildo alves pereira
+421|ivarlene gomes da silva
+422|joao pereira de sousa
+423|joaquim bezerra batista
+424|jose alves de sousa
+425|josidete paiva barreto feitosa
+426|luiz simao neto
+427|luiz gonçalves de sousa
+428|manoel possidonio filho
+429|maria aparecida do nascimento cavalcante 
+430|maria de fatima alencar 
+431|francisco ferreira de carvalho
+432|rodrigo ferreira carvalho
+433|olavo ferreira da silva 
+434|renato lucio almeida 
+435|jose batista almeida 
+436|antonio alves timóteo 
+437|antônio francisco de sousa
+438|antônio marques neto
+439|antônio ramon da silva cavalcante 
+440|antonio nilson claudino de sousa
+441|daniela da silva cavalcante
+442|claudemir de morais gomes
+443|francisco cleudo rodrigues da silva
+444|diana tavares de menezes
+445|glecyvan alves de souza
+446|iracilda rodrigues de sousa
+447|josé erisvaldo rosa de sousa
+448|joão batista lourenço sousa
+449|josé etvaldo sousa lopes
+450|josé roberto generoso lima
+451|raimundo nonato mesquita firmino
+452|luis leite pereira
+453|thadeu da silva cavalcante 
+454|saulo temio lopes lima
+455|antônio francisco alves soares
+456|wanderley marques de sousa
+457|antônio orlando soares de oliveira 
+458|antonio soares melo
+459|josé airton soares de oliveira 
+460|manoel alves resende
+461|raimundo nilson alves soares 
+462|antônio benonias costa
+463|adão kenes rodrigues braz
+464|arnaldo souza oliveira
+465|antonio carlos de oliveira braz
+466|francisco siqueira braz
+467|denis alves braz
+468|haroldo rodrigues de oliveira 
+469|gildasio braz rodrigues
+470|antônio evaldo sousa
+471|marcio mario martins
+472|antonio jose da silva ribeiro
+473|antônio marcio claudino farias
+474|fabiano ferreira de farias
+475|evandro rodrigues magalhaes
+476|francisco carlos rodrigues magalhães 
+477|fernando regino ferreira
+478|francisco ferreira sousa
+479|francisco evaldo farias magalhães
+480|francisco rodrigues da costa 
+481|francisco israel de lima
+482|isahilton ferreira de farias 
+483|francisco soares de araujo
+484|jardelsoares rodrigues
+485|joão claudino sales
+486|josé alcir claudinio farias sales
+487|josé arteiro moura farias
+488|jose nilton rodrigues
+489|josé rodrigues martins 
+490|jose wilson claudino sales
+491|luiz carlos pimentel 
+492|lemos antonio pereira lima
+493|luis rodrigues das flores
+494|mateus rodrigues soares 
+495|moacir lima filho
+496|miguel vieira soares
+497|raimundo jonas de sousa
+498|silvio de sousa ferreira 
+499|antonia erivanda araujo
+500|antônio francisco da costa 
+501|antonio vieira da costa
+502|carlos everton de sousa 
+503|cristiano bezerra ferreira
+504|francisco alves araújo filho 
+505|francisco do vale de souza
+506|francisco gonçalves filho
+507|francisco helder ferreira pinto 
+508|gerardo felicio de araújo 
+509|hugo dos santos oliveira
+510|josé almir borges dos santos
+511|josé dos anjos rodrigues neto
+512|josé luciano gonçalves da silva 
+513|josé marcos gomes de araújo 
+514|josé pacifico de araújo 
+515|marcílon moreira soares
+516|maria do socorro rodrigues santos
+517|raimundo alves de oliveira 
+518|raimundo alves mineiro
+519|reginaldo de farias alves
+520|antonio avelino viana de oliveira 
+521|antônio adão quaresma da silva
+522|ananias gomes de sousa 
+523|antonia cinadia silva 
+524|antônio adriano rodrigues moraes
+525|antônio gomes lima
+526|antônio leonardo viturino barros
+527|arlindo ferreira lima
+528|claudene paiva do nascimento 
+529|edimar pereira zacarias
+530|edinardo da silva barros
+531|francisco alves de sousa 
+532|francisco antônio de moraes 
+533|francisco antônio viturino barros
+534|francisca chaga sousa amaral
+535|francisco daniel gomes rodrigues 
+536|francisco das chagas alves da silva
+537|francisco joelson barbosa 
+538|gilvan beserra do carmo
+539|joão batista alves da silva 
+540|josé rodrigo ferreira calaça 
+541|luís gonzaga alves da silva 
+542|manoel enivaldo gomes de matos
+543|manoel marques da costa
+544|maria gomes de sousa 
+545|maria valderice sousa ferreira 
+546|nailson gomes lima
+547|raimundo gomes de barros
+548|raimundo leandro viturino barros
+549|raimundo nonato quaresma silva
+550|raimundo rodrigues de sousa 
+551|valmir de sousa lima
+552|josé humberto gomes do nascimento
+554|luciano monteiro da silva
+556|maria aparecida
+557|alexandre gonçalves leite
+558|antonino póvoa aguiar
+559|antônio alexandre albuquerque 
+560|antônio alexandre albuquerque 
+561|antônio almir canuto
+562|antonio ivandy soares cavalcante 
+563|antônio josé da silva
+564|antônio narcisio leite
+565|cícero marques braz
+566|claudimiro soares mota
+567|djaci rodrigues de souza
+568|enoque rodrigues da costa
+569|francisco pereira evangelista
+570|raquel porto santori
+572|ivan soares cavalcante 
+573|juvenal honorato de araujo
+574|manoel osmar pereira de souza
+575|raimundo alves batista
+576|raimundo pedro de araújo 
+577|raimundo reginaldo paulino
+578|vilemar sales lima
+579|vitarque lucas paes coelho
+580|antonio gerlan pereira magalhães 
+581|cícero antônio marques paiva
+582|sebastião mesquita sousa 
+583|francisco de assis magalhães rodrigues
+584|denis douglas da silva de oliveira
+585|elionaldo altino de moura 
+586|valderi rodrigues paiva
+587|juliano sousa rodrigues
+588|edilson alves de maria
+589|raimundo nonato camelo farias
+590|francisco ferreira evangelista 
+591|braulino de oliveira gomes
+592|francisco elivane ferreira gomes
+593|josé alberto de sousa
+596|anderson carlos vizentin 
+598|alexandre 
+599|pedro torres carvalho
+600|tiago silva da silva
+601|sergio cantuaria
+602|daniel luiz leal mangas
+603|wilza da silveira pinto
+604|elielza medeiros dos santos 
+605|adcleia pereira pires
+606|aldecy jose garcia de moraes 
+607|enilson solano albuquerque silva
+608|joão paulo de holanda neto 
+609|aragão brito 
+610|yury anderson souza pereira
+611|william vaz direito
+612|everaldo nascimento de almeida
+614|michelliny pinheiro de matos bentes
+615|michell costa
+616|nilton akio muto
+617|rosa maria alexandre da silva
+618|alexandre roger de araujo galvao
+619|ariel sales cordeiro ferreira
+620|breno monteiro dos santos
+621|roberto cardoso costa
+622|marcell nóvoa costa
+623|jorge monteiro da cruz
+624|dágila laura alvino lima
+625|gercy soares
+626|mário fogaça
+627|lucas dos santos sales
+628|juliana henriques lopes
+630|janaina aguiar da cruz
+634|lucas de melo mascarenhas
+636|marcos augusto de souza gonçalves
+637|nacip mahmud láuar neto
+638|everaldo
+640|kamila leão leão
+641|paulo sizo nascimento
+642|andrio andrade de andrade
+643|josias santos de oliveira
+645|jackeline miranda da rocha 
+646|joyce caroline silva teixeira
+647|valquíria duarte vieira rodrigues
+655|helio rio soares 
+656|madson jonhnston souza silva
+657|josé victor sousa de souza
+662|rosemir 
+663|cristina de melo
+664|luiz pereira rodrigues cpf 
+665|erivaldo braga dos santos
+667|tatiana pará monteiro de freitas
+670|manoel gomes da silva
+671|francisco james da silva
+672|armando freire de paiva
+673|maria da paz gomes da silva
+674|maria suzana mendes da silva
+675|alexandre vieira soares
+676|evandro ribeiro da silva
+677|antonio cícero isaias da silva
+678|jose maria alves da silva
+679|raimundo alves da costa
+680|agesislau aguiar galdino da costa
+681|antonio arlindo gomes do nascimento
+682|jacinto gomes da silva
+683|lúcia  maria ferreira lima sobreira
+684|samuel menezes de castro
+685|eraldo ximeners aragao
+686|euclides aragao de sousa
+687|firmino ocilon muniz
+688|iomar farias aragão
+689|jose geovan golçalves ferreira
+690|jose valfrido ximenes
+691|luiz gomes de farias
+692|sabino vasconcelos cavalcante
+693|valentin mesquita aragão
+694|joão antonio freire serafim
+695|edvan carlos sousa
+696|antonio rodrigues magalhães
+697|lucivaldo josé muniz
+698|francisco das chagas magalhães paiva
+699|benedito aluizio tomaz fonteles
+700|inacio nobre martins
+701|mauro ximenes aragão
+702|francisco de paiva dias
+703|francisco vinicius ximenes paiva
+704|francisco marcelo magalhaes bezerra
+705|raimundo martins parente
+706|francisco ademir soares vasconcelo
+707|raimundo nonato magalhaes muniz
+708|leonardo firmo de aragão
+709|anisio arlindo sobrinho
+710|dailon rodrigues de mesquita
+711|mateus magalhaes martins
+712|jose magalhaes farias
+713|francisco erivaldo martins
+716|jose eusebio de carvalho
+717|orlan de morais carvalho
+718|jorge luis tavares de santana 
+719|julio neto ferreira de carvalho
+720|francisco das chagas ribeeiro filho
+721|karina moreira nolasco de carvalho
+722|sindicato dos trabalhadores rurais agricultores e agricultoras familiares de catunda-ce
+723|sindicato dos trabalhadores rurais agricultores e agricultoras familiares de catunda-ce
+724|sindicato dos trabalhadores rurais agricultores  e agricultoras familiares de santa quitéria-ce             agricultoras familiares de catunda-ce
+725|sindicato dos trabalhadores rurais agricultores  e agricultoras familiares de santa quitéria-ce             agricultoras familiares de catunda-ce
+726|sindicato dos trabalhadores rurais agricultores  e agricultoras familiares de santa quitéria-ce             agricultoras familiares de catunda-ce
+727|sindicato dos trabalhadores rurais agricultores e agricultoras familiares de catunda-ce
+728|centro de tecnologias estrategicas do nordeste - cetene
+729|iland comercio e servicos de informatica ltda
+730|reitoria - universidade de pernambuco
+731|janio gloria de oliveira
+732|erconsult
+733|emater mg
+734|frederico ozanam de souza
+735|ifes - campus venda nova do imigrante
+736|gerson peixoto
+737|alex fabian rabelo teixeira
+738|associação dos meliponicultores do es
+739|jenaina 
+740|judismar barbosa
+741|federação capixaba associações apicultores
+742|ifes - campus alegre
+743|maxwel assis de souza
+744|ifes - campus alegre
+745|christiany
+746|prefeitura municipal de caparaó.
+747|wilton montebeller pinheiro
+748|cooperar consultoria
+749|talita maria pimenta de paoli
+750|jonas macedo filgueiras
+751|magali motta mendonça
+752|sebrae es
+753|adailton goncalves pinheiro
+754|edina neves teixeira fialho gomes
+755|luis carlos miranda
+756|shayane moraes
+757|evandro breda 
+758|incaper
+759|samara de oliveira
+760|secretaria do desenvolvimento agrário do estado do ceará
+761|priscila de oliveira nascimento
+762|emerson
+763|heber cruz lima
+764|rogimario faustino 
+765|luiz soares de oliveira
+766|francisco luciano melo lima
+767|alberi gomes ribeiro
+768|jose de sousa marques
+769|francisco braz de oliveira neto
+770|maria gorete de melo vieira
+771|raimundo aldenir gomes ribeiro
+772|francisco romerio rodrigues dos santos
+773|diego inacio do nascimento 
+774|darly junior resende prudencio
+775|levy teixeira melo
+776|agostinho sales portela
+777|antonia joseana martins rodrigues
+778|eduardo marques alves aliaduz
+779|francisco jose pereira abreu
+780|gabriel carvalho mesquita
+781|isabel ribeiro lopes cavalcante de sou
+782|jose aldebrando da costa
+783|jose de oliveira mesquita
+784|luciano camelo pinto
+785|luzia de sousa sampaio
+786|maria bezerra magalhães camelo
+787|maria leda sales de carvalho
+788|wilson rodrigues damasceno 
+789|francisco alison andre rodrigues de mat
+790|edilberto lima araújo 
+791|antonio joaquim martins feitosa
+792|gilson goncalves de oliveira
+793|francisco dos passos pereira de almeida
+794|gilmar gondim bezerra lima filho
+795|firmino valentino de sousa martins
+796|manoel camelo de oliveira
+799|secretaria municipal de agricultura
+800|carpil
+801|instituto federal de alagoas  - ifal 
+802|secretaria de agricultura e abastecimento
+803|carpil
+804|banco do nordeste do brasil
+805|carpil
+806|banco do nordeste do brasil s/a
+807|antonio benedito ângelo
+808|prefeitura do pilar
+809|embrapa alimentos e territoriosterritórios 
+810|dionízio castro de oliveira
+811|secretaria municipal de agricultura 
+812|guilherme belmonte
+813|antônio leite dos reis
+814|eduardo dos santos oliveira
+815|prefeitura municipal de joaquim gomes
+816|carpil
+817|prefeitura municipal de major isidoro
+818|amauri de barros rocha
+819|prefeitura de dormentes pe
+820|carlos newdmar vieira fernandes
+821|josé batista de almeida 
+822|pmt/secretária de agricultura e recursos hídricos 
+823|paula caroline alves lima
+824|taynara moreira lima
+825|instituto federal de educação, ciência e tecnologia do ceará - campus boa viagem
+826|instituto federal de educação, ciência e tecnologia do ceará - campus boa viagem
+827|instituto federal de educação, ciência e tecnologia do ceará - campus boa viagem
+828|samuel de andrade lima
+829|sem instituição
+830|bartolomeu alves olanda
+831|pedro julio de almeida 
+832|pedro marcelino de almeida
+833|jose roberto oliveira alves 
+834|cleuton cavalcante de souza
+835|paulo alves martins junior 
+836|epitácio loiola filho
+837|gesiel oliveira lima  
+838|elizon gonçalves velozo
+839|leandro gonçalves da silva
+840|josé raimundo carlos
+841|vicente luiz neto
+842|francisco valdo lima costa
+843|argemiro marcelino de almeida
+844|raimundo nonato de almeida
+845|gandra consultoria 
+846|weslley santos
+847|ifpa campus conceição do araguaia 
+848|coopassam
+849|instituto federal de educacao, ciencia e tecnologia do sertao pernambucano
+850|associação dos apicultores de claro dos poções/apiclaro 
+851|jose ferreira cavalcante
+852|paulo roberto reis loiola
+853|francisco josé da silva
+854|mauro ferreira lima
+855|afma
+857|silvarco batista ferreira
+858|cleonilson alves dos santos
+859|fernando vieira
+860|josé carlos silva pereira
+861|rafael campelo silva
+862|monica de jesus da cruz
+863|uenice correa
+864|adepara
+865|augusto solano lobo peralta
+866|sumaya emilia martins paulino
+867|manoel marques dos anjos filho 
+868|cláudia andréia ribeiro de almeida
+869|apicultores(as) da agricultura familiares de ubai e região apifu
+870|associação dos apicultores de canaã dos carajás - aacc
+871|sudam
+872|prefetura de tucumã
+873|neyvan borges de lima
+874|leandro de lima sousa
+875|prefeitura municipal de canaã dos carajás - pará
+877|ifpa - instituto federal de educacao,ciencia e tecnologia do para
+878|mara ana dos passos amaral
+880|marco aurélio de almeida
+882|qualifica servicos de consultorias e treinamentos
+922|mauricio kaiano
+925|francisco placido magalhaes oliveira
+926|eduardo henrique soares alves
+927|luz marina lopes de almeida
+928|samuel menezes de castro
+929|joserlandia de arruda 
+930|ana alice de queiroz 
+934|daniel santiago pereira
+938|afma
+947|eduardo lopes santos
+950|apoliana nascimento da silva
+951|sandro alves ramos
+952|hermes rocha da cruz 
+953|manoel barbosa da silva
+954|isaldete araújo dos santos 
+955|josé eufrasio da silva
+956|acelmo freire almeida
+957|natalico nascimento de jesus 
+958|secretaria de agricultura de porto de pedras
+959|arnaldo pantoja da costa
+960|melson rodrigues de queiroz 
+961|ruraltec projetos e consultoria ltda
+962|edson rodrigues marques junior
+963|kênia marcelino 
+964|orlando jose neves 
+965|sebrae ba
+966|ass. de apicultores e agricultores familiares da agrovila 20 e região
+967|adriana morais silva
+968|jailson santiago de santana
+969|associação dos pequenos e médios produtores rurais de espraiado e regiões circunvizinhas
+970|ediuilson marques de oliveira
+971|eliene de souza martins
+972|jose iram mota alves
+973|prefeiturade ibotirama 
+974|vitória
+975|natan rodrigues guimarães dos santos
+976|prefeitura municipal de sebastião laranjeiras
+977|sandro oliveira silva
+978|sebrae bahia
+979|prefeitura de presente dutra ba
+980|joão machado gonçalves
+981|prefeitura municipal  de ipupiara 
+982|associação dos apilcutores e e meliponicultores do distrito paz de salobro a a m d p s
+983|cooperativa dos apicultores produtos apícolas e derivados e produtores da agricultura familiar e economia solidária da região do rio gavião e serra geral- coopmel 
+984|marcelo brito neves 
+985|prefeitura municipal de barro alto ba 
+986|cooperativa dos apicultores e agricultoras da região de irecê 
+987|matheus fideles ferreira
+988|josé ilson de araújo silva
+989|allan kardec de souza pereira 
+990|associação de apicultores de guajeru bahia
+991|associação de pequenos produtores familiares moradores ribeirinhos e extrativistas da comunidade de barrinha do são  francisco 
+992|associação dos agropecuáristas e agricultores da comunidade alagadiço/laranjão
+993|márcio pires de oliveira
+994|liel carlos de oliveira ramos
+995|indira bastos de souza lima
+996|josé lucas oliveira rêgo 
+997|andré torres 
+998|rian erik araujo de oliveira
+999|antonio nogueira magalhaes
+1000|ione souza da silva
+1001|joão batista da rocha 
+1002|sávio rocha barreto da silva
+1003|hugo pereira gonçalves dourado 
+1004|associação regional dos criadores de abelhas lagoinha
+1005|sândalo ricardo rego paim
+1006|associação comunitária dos trabalhadores rurais de mandacaru
+1007|seagri/bonito
+1008|dorinaldo alves da silva 
+1009|jurandi
+1010|claudineia macario dos santos
+1011|associação comunitaria de agricultores e agricultoras familiares de rodagem
+1012|iranilson alves da  silva 
+1013|lilasio
+1014|associação de desenvolvimento rural e agropecuário de prevenido
+1015|apiario almeida 
+1016|edielson de souza maciel 
+1017|fábio 
+1018|fabiano alves monteiro 
+1019|associação comunitária dos pequenos produtores (a) rurais da eureca
+1020|mauricío neves de castro
+1021|ilza mara cavalcante portela
+1022|uelber cavalcante de figuerêdo 
+1023|welinton fernandes de oliveira alencar 
+1024|leandro queiroz barreto
+1025|associação dos apicultores de barra aapiba
+1026|codevasf
+1027|rúbia dos santos rosa 
+1028|ana beatriz
+1029|nailda rodrigues dos santos 
+1030|marisa oliveira da silva
+1031|antonio barbosa neto 
+1032|acefasa
+1033|milena 
+1034|eliomar
+1035|alex alves monteiro 
+1036|rafael sodré farias 
+1037|antonio marcos pereira miranda
+1038|gilberto de jesus silva
+1039|lindalva
+1040|josé augusto santos de souza
+1041|solange ferreira dos anjos
+1042|jackson farias santos júnior
+1043|associação comunitária de capoeirão e adjacências
+1044|eraldir rocha
+1045|joaquim pergentino dos santos
+1046|ronilson nogueira  de oliveira 
+1047|prefeitura de igaporã bahia
+1048|antonio lima hernandez
+1049|codevasf 
+1050|isabel rivas maximus denis
+1051|aparecido alves de souza
+1052|silvério de oliveira júnior
+1053|companhia de desenvolvimento e ação regional - car
+1054|associação de pequenos produtores rurais - arco verde- mossorongo
+1055|danilo figueredo novais
+1056|juarez teixeira dos santos
+1057|hilzaneide de figueiredo
+1058|eila suzan almeida santos
+1059|cooperativa de apicultores do oeste da bahia 
+1060|ademar martins pereira 
+1061|associação de apicultores de condeúba 
+1062|edimarcos silva alves
+1063|edson silva de queiroz 
+1064|gilmario dos santos mendes
+1065|nelsivan 
+1066|mais ambiente
+1067|edirlan miranda de oliveira souza
+1068|valdeni ribeiro soares
+1069|vivaldino c medeiros
+1070|associação de policultores de umburanas-
+1071|lionela pimentel guimarães
+1072|mateus ramos conceição 
+1073|cooperativa de apicultores de tucano
+1074|associação promocional agrícola de caculé
+1075|matheus alves de souza oliveira
+1076|prefeitura municipal de central 
+1077|marcos antônio de souza oliveira
+1078|lourivaldo santos mendes
+1079|andreia de souza cruz
+1080|armanildo figueredo
+1081|aureodourado@hotmail.com
+1082|deusdete pereira de almeida 
+1083|monique dos santos oliveira
+1084|instituto federal de educação, ciência e tecnologia da bahia– ifba
+1085|josevan pereira de queiroz
+1086|associação flor de cactost
+1087|associação  dos pescadores do estreito ape
+1088|marcos pereira de oliveira 
+1089|luiz antônio de oliveira
+1090|luiz antonio alves de souza
+1091|secretaria de agricultura
+1092|associação dos pequenos agricultores fecho e fundo de pasto de sumidot
+1093|amomel 
+1094|prefeitura municipal de irece - meio ambiente
+1095|jocelia meira chagas 
+1096|douglas mateus neves oliveira
+1097|erenildo de magalhães
+1098|secretaria municipal de agricultura e abastecimento 
+1099|coopamesf 
+1100|associação dos pequenos agricultores familiares do barreiro, belém ,covão e região
+1101|joao goncalves de souza
+1102|ednilson 
+1103|joselito sodré queiroz
+1104|flávio rodrigues cordeiro dos santos
+1105|thiago raphael felipe de araujo
+1106|edivanda da costa santos 
+1107|joaquim ferreira de souza 
+1108|givanilson pereira de jesus
+1109|itana domingues boa-sorte
+1110|adailson paiva santos filho
+1111|vilton pereira da silva
+1112|prefeitura municipal de serra do ramalho
+1113|josé fernandes
+1114|idernilton magalhães 
+1115|andré 
+1116|clara vitória
+1117|manoel silva pereira
+1118|if baiano 
+1119|prefeitura m. de seabra
+1120|manoel severino da silva
+1121|cesol/comvida
+1122|adecolapa - associação de desenvolvimento comunitário do município de bom jesus da lapa - ba
+1123|prefeitura
+1124|zenailde ribeiro de jesus
+1125|associação dos pequenos produtores rurais da localidade de quincas
+1126|reinilson rodrigues de oliveira 
+1127|roberto martins novais
+1128|juarez martins de matos
+1129|morgania bezerra machado
+1130|josé carlos albuquerque da silva
+1131|codevasf 2sr
+1132|nilvano 
+1133|paulo andre da rocha perris
+1134|romendes marques de souza 
+1135|henrique aparecido de oliveira 
+1136|bruno souza matos
+1137|carla renata santos dos santos
+1138|prefeitura municipal de tanque novo
+1139|ana angélica dos santos
+1140|secretaria municipal de agricultura e meio ambiente
+1141|alberico paiva de almeida
+1142|oldegar cardoso dourado filho
+1143|hildebrando gomes cedro
+1144|danilo de lima castro
+1145|mauro luciani gonçalves santos
+1146|prefeitura municipal de urandi-ba
+1147|prefeitura municipal de ourolandia
+1148|carlos joulbert alves de souza
+1149|manoel nicolau de souza neto
+1150|aapimg assocaapimig associação dos apicultores da microrregião de guanambi-ba
+1151|givanildo bispo do nascimento
+1152|ademilson oliveira cruz
+1153|associação dos apicultores de caem
+1154|luiz alberto barbosa
+1155|erconsult
+1156|jocsã pereira neiva
+1157|aderbal oliveira dos s  antos
+1158|tony sergio cruz da silva
+1159|wilson nunes de oliveira
+1160|clebio mascarenhas de andrade
+1161|israel ferreira martins
+1162|carina alves martins
+1163|lucivaldo soares gouveia
+1164|willhyan alves neiva
+1165|renato teixeira santos
+1166|hailton alves de oliveira
+1167|tatiane neiva barreto
+1168|cooperativa dos apicultores de campo alegre de lourdes 
+1169|eduardo santos oliveira
+1170|associaçao dos pequenos produtores rurais da comunidade bom sucesso
+1171|leonardo alves dourado
+1172|jamile de araujo sousa
+1173|claudio vitor pereira figueiredo
+1174|sandro sodré nunes
+1175|juvenzio abade dos santos filho
+1176|jose carlos de souza pereira
+1177|joão batista soares ferreira 
+1178|vilmario alves coelho
+1179|valter gomes de jesus
+1180|clebiton charles martins de sousa
+1181|lucas amorim rocha
+1182|pablo martins neves
+1183|airan dos santos protázio
+1184|if baiano
+1185|associação dos pequenos produtores rurais de capoeira e adjacências
+1186|prefeitura municipal de caém 
+1187|filipe gomes dos santos
+1188|raiana franca malaquias 
+1189|prefeitura municipal de ibitita 
+1190|anselmo oliveira alencar 
+1191|adjânio  santos silva
+1192|treinamento técnico operacional na criação de abelhas
+1193|sudene
+1194|amauri nascimento
+1195|cristiano alves queiroz
+1196|joelisio alves laranjeira
+1197|paulo marcos guimarães de sousa
+1198|gilliad roozevelt arcanjo de lima
+1199|alberto nunes barreto filho
+1200|emerson shario ancelmo de souza 
+1201|edmar sodre dos santos
+1202|alberto rodrigues castro junior
+1203|felipe sodré farias
+1204|gabriel nascimento patrocinio
+1205|sergio nunes araujo de souza
+1206|uarley dos anjos sousa
+1207|dariomar alves de andrade
+1208|gilmar gomes de matos
+1209|maria da conceição barreto mendonça
+1210|amilton filho silva barreto
+1211|wagner ferreira do nascimento
+1212|jose carlos d jesus oliveira
+1213|magda ferreira do nascimento
+1214|robson alves dos anjos
+1215|leonardo nunes de oliveira
+1216|miralva pereira de miranda
+1217|ires fidelis da silva
+1218|fabio barbosa de novaes
+1219|lucas santos neiva
+1220|marineide barbosa da silva
+1221|luis alves da silva
+1222|aline cristina da silva moraes
+1223|reinilton neres dos anjos
+1224|joão gomes rocha neto 
+1225|ramon neves rocha
+1226|sebrae bahia
+1227|joaci neiva barreto
+1228|instituto de desenvolvimento sustentável bahiano - idsb
+1229|paulo sérgio pereira de araujo
+1230|elieuton agamenon alves barreto 
+1231|diego batista de oliveira abreu
+1232|toni reis dias pereira valois 
+1233|talles wigino pereira lins
+1234|iandro 
+1235|maria valdenete pinheiro nogueira
+1236|mercejane duarte de almeida
+1237|luiz alves barreto neto
+1238|marcos andrade de souza
+1239|marcela leite da silva
+1240|cooperativa do piemonte da diamantina - coopd
+1241|associação dos apicultores e meliponicultores do município de central
+1242|associação de ação social social e preservação das águas, fauna e flora da chapada norte
+1243|paulo roberto de souza santana
+1244|prefeitura municipal de itaguaçu da bahia
+1245|claudio pereira dos santos
+1246|associação dos pequenos agricultores da comunidade de baixao
+1247|markus breuss
+1248|cristiane moraes
+1249|tatilene maria dos santos
+1250|antonio carlos almeida santos
+1251|josé rafael muricy junior
+1252|cleber da silva oliveira
+1253|adilton silva de jesus
+1254|gustavo lisboa
+1255|gean leno cassimiro melo
+1256|luciano moura
+1257|john randy carlos de jesus
+1258|seplan ba
+1259|nilson moreira cardoso
+1260|cooperativa apicola e pesqueira de campo formoso
+1261|maria anita lopes de souza
+1262|allan cardec souza de oliveira
+1263|aemerson barbosa de souza
+1264|anderson baima de queiroz
+1265|mauricio andrade barreto
+1266|joão estevam da silva
+1267|mauri barreto pereira
+1268|secretaria de meio ambiente, irrigação e agropecuária
+1269|fabiano de jesus souza 
+1270|prefeitura municipal de morpará - secretaria de agricultura
+1271|ivanilde pereira de queiroz silva 
+1272|prefeitura municipal de senhor do bonfim
+1273|clesi santana silva
+1274|gilberto alves de almeida 
+1275|audinor da silva barreto
+1276|jose messias neto
+1277|cleriston souza freitas
+1278|josé da silva oliveira
+1279|rosálio barbosa de oliveira
+1280|hiao marques dos santos
+1281|diarlei dos santos martins pereira
+1282|nathan marques dias
+1283|maria kátia rosa de araujo
+1284|secretaria municipal de agricultura, meio ambiente , comercio e industria.
+1285|marta geane matos marques
+1286|eduardo sodré martins
+1287|antônio alves da silva filho
+1288|prefeitura municipal de campo formoso 
+1289|marciano 
+1290|edipo freitas dos santos
+1291|edcarlos de oliveira
+1292|rafael gomes dos santos
+1293|andrey macedo de jesus
+1294|rozalvo neris de solza junior
+1295|noé  alves de souza
+1296|henrique martins saraiva
+1297|ramilton da silva almeida
+1298|joselita
+1299|secretaria desenvolvimento social
+1300|magno da costa marques
+1301|welde alves de almeida
+1302|luciano rocha
+1303|josé dionísio borges de macêdo
+1304|associação comutária agropastoril de vereda da onça
+1305|elias alves dos santos
+1306|dayane silva gomes
+1307|vicente dos reis neto
+1308|gilmar fernandes
+1309|eduardo alves dos santos
+1310|ednaldo alves dos santos
+1311|hernnades macário dos santos
+1312|central das associações de agricultores familiares de santana
+1313|vanusia gomes dos santos
+1314|cooperativa apicola e pesqueira de campo formoso
+1315|associação comunitária dos trabalhadores rurais de mandacaru
+1316|codevasf
+1317|icaro gabriel batista paiva rocha
+1318|valterng@gmail.com 
+1319|cantidio soares nunes 
+1320|josemar pereira evangelista
+1321|amaphd
+1322|associação de apicultores e apicultoras de nordestina
+1323|erivelton alves medrade
+1324|roberto willian alves e sousa gabrielli
+1325|daiana reis santana rodrigues
+1326|filemon jurema de oliveira 
+1327|matheus fideles ferreira
+1328|jean cesar moreira da silva
+1329|valdenilson barbosa de sousa
+1330|marcone matos de oliveira
+1331|vaniel pereira da silva
+1332|celcino ribeiro de almeida
+1333|idelson paulino neto
+1334|pedro almeida de sousa
+1335|eloisio celestino da silva
+1336|juvenilton joaquim da silva
+1337|vanuzia pereira de almeida silva
+1338|francisco de assis carlos cardoso
+1339|coagrose - cooperativa agroindustrial do sertão
+1340|josé andrade mota ferreira 
+1341|isaildo josé de araujo
+1342|milton barbosa de sousa
+1343|eduardo alves do amaral
+1344|mario sergio sousa oliveira
+1345|weuto francisco de sousa
+1346|agnandes saraiva dos santos
+1347|valquíria damasceno dos santos
+1348|alan kardec barbosa sodré
+1349|roberval josé de oliveira
+1350|joão batista bernardo
+1351|josé bernardo filho
+1352|angela nascimento da silva souza 
+1353|associação dos apicultores do município de capela do alto alegre bahia
+1354|mouzer hilston dos santos araújo
+1355|michael alberto alexandre dos santos  
+1356|raí pereira leite
+1357|raildo pereira filho
+1358|armilson sousa santos
+1359|sergio fernando almeida barreto
+1360|roberto oliveira de andrade
+1361|manoel mendes da silva filho
+1362|alan ribeiro da silva
+1363|edenilson ribeiro dos santos
+1364|roberio da silva dourado
+1365|edson ribeiro sodre
+1366|sergio ribeiro neto
+1367|wilson ribeiro sodre
+1368|wilson carlos leite
+1369|buriaapis buritirama associação de apicultores 
+1370|edgar lopes guirra
+1371|associação comunitária dos lavradores e pequenos criadores de carnaiba de baixo e adjacências
+1372|reinilso ferreira gama
+1373|alcides rodrigues da silva
+1374|antonio rodrigues dos santos
+1375|arlindo rodrigues dos santos
+1376|claudio ribeiro sodre
+1377|marco antonio sodré de araújo
+1378|cleiton de araújo pereira
+1379|edivaldo sousa leite
+1380|camila fernandes leite
+1381|vitor hugo souza leite
+1382|pablo henrique sousa leite
+1383|francisco antonio marcelino gonçalves
+1384|prefeitura municipal de buritirama
+1385|prefeitura municipal de serra dourada
+1386|mikaella rodrigues sodre santos
+1387|ivan leite da silva
+1388|joão batista dos santos de souza
+1389|joão martins de almeida filho
+1390|ana paula da silva martins
+1391|gilson torres da silva
+1392|gustavo silva martins
+1393|leonardo de jesus sodre
+1394|joão victor irineu dos santos
+1395|daniel santos martins
+1396|helton barreto de almeida
+1397|gilvan martins ramos
+1398|kayke augusto santos silva
+1399|anisio nunes de freitas
+1400|sebastião fernandes leite
+1401|elimar martins ramos
+1402|wilson leite da silva
+1403|marizam rosa barreto
+1404|juarez pereira de sousa
+1405|prefeitura de salvaterra
+1406|emater pará
+1407|prefeitura municipal de dom eliseu 
+1408|danielton brabo ribeiro 
+1409|yasmin barros
+1410|natália priscila holanda ferreeira 
+1411|antonio marcos toquero da silva 
+1412|lucas wesley santos da silva 
+1413|jonathas lima
+1414|marcos antônio albuquerque barros
+1415|allqually
+1416|m&a negocios imob e const ltda
+1417|macunaíma agroindústria agroindutria e comercio de polpas ltda
+1418|superintendência do desenvolvimento da amazônia
+1419|joão batista dos santos oliveira 
+1420|rosemary nonato lobato
+1421|ana cristina pinheiro de souza
+1422|rafael gomes dos santos
+1423|juliene guedes de souza
+1424|carleide gomes bastos
+1425|ifpa - instituto federal de educacao,ciencia e tecnologia do para
+1426|quésia sá pavão
+1427|erasmo dourado bastos
+1428|gilmar vieira macedo
+1429|dimas guedes de souza
+1430|abel da costa monteiro
+1431|deived souza pantoja 
+1432|analdo martins da silva junior
+1433|emater pará
+1434|sebrae pará
+1435|prefeitura municipal de chaves 
+1436|sindicato rural de chaves
+1437|mariele dos santos araujo
+1438|emater pará
+1439|adalberto de moraes
+1440|biotec amazônia
+1441|instituto federal de educação, ciência e tecnologia do para
+1442|hercilia
+1443|cacauway
+1444|thiago oliveira de brito
+1445|mauro sergio brandao de frança
+1446|conceicao menezes de frança
+1447|embrapa amapá
+1448|mauro roberto de morais pereira
+1449|sebrae pará
+1450|sindicato dos trabalhadores e trabalhadoras rurais agroextrativista de gurupá 
+1451|guama polpas industria e exportacao ltda
+1452|marilia tavares dos santos
+1453|açaí d'amazônia 
+1454|márcio josé santana de oliveira
+1455|antonio pedro de abreu gama 
+1456|jesaias calderaro pereira 
+1457|helenice cesar brito da silva
+1458|sueli tavares da silva 
+1459|ag enterprise
+1460|ffrancenilson rodrigues mendess
+1461|empresa brasileira de pesquisa agropecuária
+1462|mauro alex souza motta
+1463|renata
+1464|adriana cardoso
+1465|cintia lima
+1466|waldemilza de almeida castro santos
+1467|jane soeli gomes da silva
+1468|sheila dos santos tavares
+1469|sheila dos santos tavares
+1470|associação comunitária pais e filhos do km 42 curuçá 
+1471|prefeitura municipal de cametá
+1472|codevasf
+1473|cooperativa agroextrativista e industrial dos agricultores familiares familiares de cametá-pá coopfac 
+1474|antônio xavier días 
+1475|prefeitura municipal de oeiras do pará
+1476|semma 
+1477|ifce - instituto federal do ceara - campus crateus
+1478|ifce - instituto federal do ceara - campus crateus
+1479|prefeitura de muaná
+1480|prefeitura municipal de barcarena 
+1481|maria emilia araujo resende
+1482|luciana rodrigues
+1483|maria da conceição rodrigues da paz 
+1484|maria da conceição rodrigues da paz 
+1485|rodrigo lima
+1486|cooperativa agroextrativista do rio ararama e regiões vizinhas (cooperativa ouro verde)
+1487|waldecir oliveira da silva
+1488|paulo sergio botelho soares 
+1489|raimundo augusto dos santos nascimento
+1490|wildson de moraes duarte da silva
+1491|ana lúcia serrão gomes
+1492|secretaria de agricultura e pesca de oeiras do pará 
+1493|secretaria municipal de meio ambiente
+1494|semagri - pma
+1495|união municipal em benefício de uibaí - umbu
+1496|fábio araújo 
+1497|samuel benigno queiroz filgueiras
+1498|alberto dias botelho
+1499|jose carlos de souza
+1500|carlos alberto da silva dantas
+1501|joão da assunção pena da costa
+1502|secretaria de estado de desenvolvimento agropecuário e da pesca
+1503|vivian de araújo lameira
+1504|sebrae pará
+1505|centro social e cultural semente do açaí
+1506|ifpa - instituto federal de educacao,ciencia e tecnologia do para
+1507|layse barreto de almeida
+1508|jefferson barros de oliveira
+1509|municipio de cametá
+1510|universidade do estado do pará
+1511|dayse dudley 
+1512|instituto de extensão, assistência e desenvolvimento rural do amapá – rurap
+1513|prefeitura de benevides
+1514|prefeitura municipal de castanhal
+1515|alberto koji takakura
+1516|getúlio bonneterre 
+1517|asis 
+1518|marcos vinícius ferreira silva
+1519|augusto cesar moura da silva
+1520|eliene lourinho 
+1521|cesar augusto rodrigues de souza
+1522|prefeitura municipal de chaves 
+1523|márcia monteiro ferreira 
+1524|rosani santos dos santos
+1525|secretaria municipal de meio ambiente 
+1526|érico rogeri8 soares dos santos
+1527|ricardo junior martins fernandes
+1528|joão raimundo cardoso
+1529|alcinelson pinheiro silva
+1530|lucas soares monteiro
+1531|oséiasdos santossilva
+1532|samuel menezes de castro
+1533|federação associações comunitárias de boa viagem
+1534|josé alriberto pinheiro 
+1535|ematerce 
+1536|associação comunitária dos produtores rurais de mineirolândia
+1537|mateus da silva dias
+1538|associação dos criadores de caprinovinocultores de jaguaretama
+1539|fazenda santo ambrosio sao
+1540|adatur turismo eventos e treinamentos
+1541|aureny maria pereira lunz
+1542|rafaella heinzen
+1543|adepara
+1544|julip batista dos santos
+1545|agroleal produtos agropecuario unipessoal ltda
+1546|arlene dp socorro brabo pereira
+1547|secretaria do desenvolvimento rural,  agricultura e meio ambiente-sedrama.
+1548|josé ricardo mendes de sousa
+1549|cooperativa agroextrativista capimense- coopac
+1550|instituto federal do pará 
+1551|açai boyra
+1552|alexia ohana carlos da silva coelho 
+1553|jose filho
+1554|biotec amazônia
+1555|cocavip 
+1556|sbpc
+1557|renildo da silva fonseca junior 
+1558|cooperlimpa
+1559|janaina martins de souza 
+1560|prefeitura municipal de augusto corrêa
+1561|cooperativa de produção da agricultura familiar e bio combustivel do estado do ceara
+1562|dayane neves
+1563|antonio barbosa da silva
+1564|denyson marques barros
+1565|cicero santana
+1566|josé martins galdino neto
+1567|josefa viana costa
+1568|maria helena da silva
+1569|noel serafim da silva
+1570|josé adelmo dos santos
+1571|josé sebastião da costa
+1572|manoel neilson alves vidal
+1573|lamarca engenharia
+1574|josé veligton bezerra
+1575|josé nascimento da silva
+1576|adriano batista zanella
+1577|arapis - associação riachence de apicultores
+1578|elijalma augusto beserra
+1579|maria dias
+1580|francisco joaquim filho
+1581|tiago silva rocha 
+1582|adevaldo pereira da rocha
+1583|jairon dos santos ramos
+1584|dnr
+1585|joaquim teixeira douzaa
+1586|secretaria municipal de meio ambiente
+1587|codevasf
+1588|gabriel
+1589|cooperativa agrícola mista dos pequenos produtores de parambu
+1590|jose itamar feitosa de macedo
+1591|associação dos apicultores flor da amazonia=apifam
+1592|francisco alves da mota 
+1593|francisco josé de sá dutra
+1594|sandro ramos de oliveira
+1595|maycon dos santos lucena
+1596|cristalino 
+1597|joelma mariano da paixão 
+1598|ney alex dos santos dutra
+1599|simaria delmaschio da silva
+1600|josé licíndo rosa de souza 
+1601|ronildo sousa lopes
+1602|francisco bandeira da silva
+1603|edgar techio
+1604|walterlene santos garcia
+1605|nedio jacó vanini
+1606|marcelo oliveira amaral
+1607|edivaldo vieira gonçalves 
+1608|manoel viana almeida
+1609|adriana maite
+1610|sônia maciel de almeida 
+1611|vilson ddmartine
+1612|municipio de leme do prado
+1613|jonas almeida costa
+1614|aline de oliveira carvalho
+1615|andre dos santos carcalho
+1616|ufvjm
+1617|maria aguiar da cruz
+1618|joel de oliveira pereira
+1619|alaíde martins rocha 
+1620|milton gonçalves costa
+1621|guilherme coelho de sousa
+1622|ademir natal
+1623|roberto carvalho dos santos
+1624|claiton s e silva tita 
+1625|edimar jose fereira
+1626|jose linhares
+1627|adriano oliveira sales
+1628|fabio andre campos baía 
+1629|rota da abelha
+1630|governo da bahia
+1631|paula calaça
+1633|wanderley magalhães barreto 
+1634|edmilson de jesus santos
+1635|genivaldo gonçalves de queiroz
+1636|prefeitura municipal de são joão de pirabas
+1637|levi oliveira vicente 
+1638|gilvania antônia da cruz silva
+1639|artecei produções artísticas  e culturais
+1640|gustavo dangiolella
+1641|apiario ouro verde
+1642|joelson carneiro alexandre
+1643|rafaela sousa leite
+1644|milton pereira de sousa
+1645|jose roberto neto
+1646|regiane sousa novais leite
+1647|maria nazareth rodrigues oliveira
+1648|ofício do registro de imóveis, títulos e documentos e pessoas jurídicas
+1649|codevasf
+1650|marcos roberto 
+1651|amilton mendes de oliveira
+1652|instituto federal de educação, ciência e tecnologia do rio grande do norte | pau dos ferro
+1653|elias carneiro de morais ferreira
+1654|rogério dalló
+1655|francisco de assis junior
+1656|cooperativa dos apicultores produtos apícolas e derivados e produtores da agricultura familiar e economia solidária da região do rio gavião e serra geral- coopmel 
+1657|paulo césar andrade da costa
+1658|fillipe cesar de oliveira nascimento
+1659|aama - associação apis mata atlantica
+1660|francisco antonio rodrigues soares 
+1662|antonio francisco vieira gomes
+1663|francisco marcio gomes vieira
+1664|antonia zenaide alves leite
+1665|antonio klebio alves pires
+1666|francisco cleiton rodrigues da silva 
+1667|fundacao universidade estadual do ceara 
+1668|antonio pereira de sousa
+1669|carlos andré nicolau da cruz 
+1670|prefeitura municipal
+1671|jose araujo dos santos
+1672|francisco rogério almeida santos 
+1673|cláudio gonçalves paulino
+1674|janete nunes alves da silva
+1675|antonio luis da silva
+1676|jefferson barros de oliveira
+1677|girlene muniz bastos
+1678|márjori muniz bastos
+1679|denilson lima da silva
+1680|aproapa
+1681|jorge ferreira de sousa
+1682|carlos vicente da silva
+1683|secretaria de estado de meio ambiente, desenvolvimento econômico, produção e agricultura familiar - semagro
+1684|fundação jupará
+1685|jose ricardo nogueira da silva 
+1686|tânia de sousa leite
+1687|claudino de oliveira castro 
+1688|secretaria municipal de saúde
+1689|francisco gomes de sousa
+1690|alessandra rocha marvão 
+1691|ana melo da silva elias
+1692|jodenilson moreira da silva
+1693|antonio vieira do nascimento
+1694|josue dos santos vicente
+1695|prefeitura municipal de água branca 
+1696|flávia ferreira da silva
+1697|karcos batista 
+1698|maria  celia  cardoso damasceno
+1699|sandra andrea santos da silva
+1700|marcial araújo batista 
+1701|edileuza fraga padim
+1702|ivo jose lima
+1703|clemilton cruz matos
+1704|prefeitura municipal de maribondo
+1705|renato ferreira de sousa
+1706|erinaldo jose de menezes
+1707|neilson de oliveira gaia
+1708|prefeitura municipal de girau do ponciano 
+1709|ione de jesus da cruz
+1710|antónio jorge rocha quaresma 
+1711|deuzami damascena da costa
+1712|dario ferreira da silva 
+1713|associação dos produtores rurais de limoeiro de anadia
+1714|prefeitura municipal de parambu
+1715|wanderley wille
+1716|reginaldo conrado do nascimento
+1717|cicero adail leite
+1718|josé carlos de carvalho
+1719|nayane batista sousa
+1720|prefeitura municipal de juazeiro do norte
+1721|cooperativa dos agricultores e empreendedores familiares rurais do cariri - coopaefarc
+1722|jose caetano sobrinho
+1723|universidade federal do pará
+1724|jorge luiz alves da silva
+1725|francisco celso monteiro
+1726|francisco valentino de sousa filho
+1727|francisco silva lima
+1728|hildeberto nergino oliveira filho
+1729|matias alves bezerra neto
+1730|francisco batista bezerra filho
+1731|cláudio nascimento oliveira júnior 
+1732|coopercentro
+1733|venancio josé vieira 
+1734|alberto junior goncalves ribeiro
+1735|eurides feitosa da silva
+1736|cícero roberto sampaio de lima
+1737|bnb
+1738|senar ce
+1739|manoel anderson bandeira calisto
+1740|tânia de sousa leite
+1741|jhonny santos da silva
+1742|antônio marcos gonçalves siebra 
+1743|francisco barbosa filho 
+1744|francisco gauberto barros dos santos 
+1745|dayson vaughan gonçalves de araújo 
+1746|luis jose pereira
+1747|josé uelton da silva 
+1748|associação frutos da terra
+1749|ivo gionne araújo nascimento 
+1750|abmael cavalcante milhomem
+1751|francisca tatiana silva 
+1752|messias gomes barbosa
+1753|mateus grangeiro de araujo
+1754|welison de sousa bezerra
+1755|associação dos criadores de ovinos e caprinos de aiuaba - ce
+1756|associação comunitária dos mulungu gameleira e região
+1757|raimunda avanice mota de sousa
+1758|lidiane alves pereira
+1759|wilker gomes de sousa
+1760|francisca cleide gomes mota
+1761|maria mirela gomes de andrade
+1762|gil08 gilmario da silva santos
+1763|cicero antonio de sousa
+1764|celi gomes de sousa
+1765|raimunda nonata da silva ferreira
+1766|alcinete ferreira rodrigues
+1767|antonia regina celia mota de sousa
+1768|maria margarida fidelis de sousa
+1769|raimundo roberio mota
+1770|maria francelino da silva
+1773|lucia gonçalves viera
+1774|sirlandia pereira de castro
+1775|antonia vanuza francelino da silva 
+1776|francisco de assis dos santos leite
+1778|antonia marli de morais
+1779|cicero francelino da silva
+1780|maria zilma da silva oliveira
+1781|associacao comunitaria santa rita i
+1782|jose filho da silva 
+1783|amaro sérgio da silva lopes
+1784|jorge monteiro barbosa
+1785|francisco donizete alves de santanana
+1786|antônio wallison albuquerque alves
+1787|josé edilson gomes ferreira
+1788|damião de souza oliveira
+1789|claudio caetano da silva
+1790|antonio jeronimo sobrinho
+1791|josue ferreira vieira
+1792|antônio suliê torres duarte
+1793|welton alves de sousa
+1794|ediélio de sousa pereira
+1795|antonia gonçalves de araujo
+1796|maria gonçalves de araujo
+1799|pedro taveira sena
+1800|associação comunitária nossa senhora de fátima
+1801|jose sebastião ferreira
+1802|erasmo camelo da silva
+1803|francisco ferreira pereira
+1804|francisco caninde pereira de sousa
+1805|maria bonfim barreto costa
+1806|maria alveneide de souza
+1807|antonia batista de lima
+1808|maria de fatima da silva
+1809|maria nogueira rodrigues
+1810|maria conceição de sousa  lima
+1811|joel souza santos
+1812|maria rubia araujo nascimento
+1813|maria jose oliveira alves
+1814|secretaria de desenvolvimento rural meio ambiente e apoio comunitário
+1815|joao batista da silva
+1816|geraldo jose da silva
+1817|jose gonçalves barreto
+1818|francisco soares de lima junior
+1819|vanessa fernandes caetano
+1820|cesar carlos nogueira lima
+1821|maria socorro nunes dias
+1822|francisca alves de lima
+1823|vinicius cesar ferreira lima
+1824|maria nazareno leite alves
+1825|francisca leite alves
+1826|enio almeida leandro pinheiro
+1827|pascualino mota nogueira
+1828|maria nuness doss ssantos
+1829|marcondes da silva santos 
+1830|joao batista clarentino
+1831|cicera daniela araujo da silva
+1832|damião miguel da silva
+1833|erismar siqueira da silva
+1834|jose ribamar pedrosa barros
+1835|antonio frutuoso sobrinho
+1836|raimundo araujo de lima 
+1837|associação dos pequenos produtores do bode
+1838|associacao comunitaria dos pequenos produtores do assentamento salao / morada nova
+1839|antonio gilson da silva
+1840|associação comunitária dos moradores dos sítios brejo 2 volta 2 e degredo
+1841|sinval leandro de sousa
+1842|valdenor amaro lima
+1843|ocassio leoterio da silva
+1844|carlos nairton vieira silva
+1845|francisco de assis da silva
+1846|manoel cavalcante vieira 
+1847|antonio soares mota
+1848|manoel keginaldo cavalcante vieira
+1849|manoel rodrigues vieira
+1850|lucas roberto brandao lima
+1851|manoel roberto de lima mendes
+1852|jose welton pereira de lima
+1853|jose rodrigues vieira 
+1854|antonio helder da silva costa
+1855|francisco jose costa da silva 
+1856|francisco erismar de sousa severo
+1857|valdenes pereira lima
+1858|antonio edimar de sousa severo
+1859|geneton marcos cavalcante
+1860|francisco arnor sandes
+1861|marcos antonio teixeira caete 
+1862|joão duarte vieira
+1863|josé duarte vieira
+1864|francisco wamilo wagner r sousa
+1865|edvando leandro silveira
+1866|antonio frutuoso da silva júnior
+1867|associação sitio amadeu
+1868|ifce campus iguatu
+1869|francisco de assis de oliveira
+1870|matheus bezerra de araújo
+1872|associação comunitária do sítio morada nova
+1873|carlos prudente de almeida
+1874|joao candido de oliveira
+1875|antonio ademir paulino cavalcante
+1876|associaão comunitária do sítio santa rita
+1877|osvaldo ferreira da silva
+1878|francisco fabio rocha barbosa
+1879|rafael oliveira da silva
+1880|argemiro gabriel de souza
+1881|francisco leonilson da silva
+1882|prefeitura municipal de madalena
+1883|sebastiao silva vieira
+1884|silvia helena feitosa
+1885|fontenele cavalcante silva
+1886|elizeu augusto da silveira
+1887|valdi ferreira cunha
+1888|antonio felix de oliveira 
+1889|cicero carlos alves frutuoso
+1890|joao pereira de souza
+1891|antonio igor cavalcante rodrigues
+1892|associação comunitaria sitio santa tereza comunitaria rural
+1893|jose pereira da silva
+1894|joao eudes siqueira
+1895|luismar ferreira euclides
+1896|antonia bezerra moreira
+1897|joaquim coelho medeiros
+1898|jose maives verissimo do nascimento
+1899|venilson gomes arruda
+1900|lucildo vitoriano de oliveira
+1901|jose david siqueira da silva
+1902|antoniojoanes87@hotmail.com
+1903|antonio wesley da silva
+1904|jose marto clarentino da silva
+1905|quedivania fernandes amaro
+1906|clenilda martins evangelista
+1907|associacao comunitaria de cangati
+1908|francisco antonio pereira dias
+1909|zacarias batista da silva
+1910|francisco edimilson de oliveira
+1911|acallasb
+1912|francisco sergio almeida silva
+1913|roberto oliveira sales
+1914|marciel da silva freire
+1915|antonio rangel gonçalves mota 
+1916|luís gonzaga de sousa neto
+1917|cesar costa rodrigues
+1918|elialda alves ferreira
+1919|jardel lima de almeida
+1920|lara cristyne lima almeida
+1921|ezequias lemos peixoto
+1922|fabio andre da silva
+1923|francisco das chagas peixoto
+1924|josé ivo filho
+1925|francisco cristiano da silva fontenele
+1926|antonio claudio pereira anchieta
+1927|francisco neto gomes
+1928|jader uchoa queiroz neto
+1929|josé erivaldo de brito
+1930|angelino dinaja de almeida
+1931|antonio faustino gomes
+1932|francisco aecio pinheiro lemos
+1933|francisca ananda negreiros
+1934|lucio santos da silva
+1935|francisco jaques freitas nobre
+1936|ana katia da silva
+1937|francisco eudes negreiro almeida
+1938|francisco bruno peixoto do nascimento
+1939|manoel wilton da silva
+1940|francisco ubiracir da silva
+1941|jose rodrigo almeida
+1942|lucas parente de oliveira
+1943|francisco sydney diogenes saldanha
+1944|eclezia maria de lima santos
+1945|ariton saldanha de souza
+1946|jaguarleite
+1947|josé nogueira peixoto neto
+1948|raimundo freitas barboza
+1949|carlos stanlley nogueira nobre
+1950|cintia balmant henrique
+1951|adolfo peixoto fernandes 
+1952|carlos alberto barbosa nogueira 
+1953|francisco olirio pereira pinheiro 
+1954|associação comunitária dos moradores dos sítios brejo 2 volta 2 e degredo
+1955|francisco de assis bezerra 
+1956|josé rodrigues oliveira 
+1957|cosmo nogueira peixoto 
+1958|edjane dos anjos ulisses
+1959|alan michel nogueira 
+1960|vandebergue pereira dos santos 
+1961|joão paulo calou 
+1962|rodolfo matos de almeida 
+1963|josé artur lima maia 
+1964|josé olímpio pinheiro filho 
+1965|josé de campos pinheiro 
+1966|francisco eimar calou pinheiro
+1967|josé janailso de campos pinheiro 
+1968|francisco isná bezerra da costa
+1969|antonio iran ferreira da silva
+1970|jose do nascimento gonçalves
+1971|francisco edson facundo vieira
+1972|ielon cavalcante azevedo
+1973|geraldo vieira de souza neto
+1974|francisco samuel moreira carvalho
+1975|antonio mendes sobrinho
+1976|francisco gilmar andre benedito
+1977|maria ivonete medeiros de matos
+1978|joão brigido vieira neto
+1979|david de lima barbosa
+1980|antonio de jesus barbosa da silva
+1981|jose ferreira pereira
+1982|ajofral
+1983|carlos alberto lemos
+1984|antonio valter lemos
+1985|francisco girvan lima lemos
+1986|francisco adenilson lemos
+1987|francisco antonio feitosa de oliveira
+1988|dimas ribeiro maia
+1989|paulo luiz do nascimento
+1990|lucas parente de oliveira
+1991|paulo moreira de souza
+1992|jose rodrigues de souza
+1993|fabricio oliveira da silva
+1994|raimundo luilsom lemos saldanha
+1995|antonio aderlan lemos
+1996|antonio haislan lemos
+1997|hiago amaral pinheiro
+1998|gilserlanio lemos ferreira
+1999|francisco hilderlane silva freitas
+2000|sebastião pereira moreira
+2001|ednaldo mendes da silva
+2002|raimundo nonato dos reis de lima
+2003|manoel martins de souza filho
+2004|etevaldo quirino silva
+2005|ernanes do nascimento carneiro
+2006|francisco ermano dos santos
+2007|antonio ricardo nobre barros
+2008|francisco darlan da silva cardoso
+2009|antonio eduardo de carvalho gonçalves
+2010|valdenor gomes sena
+2011|marcones ribeiro sena
+2012|jose brigido vieira filho
+2013|francisco evandro quirino silva
+2014|jose eugenio rodrigues vieira
+2015|associaão comunitária do sítio dinamarca
+2016|nagibio pereira da silva
+2017|joão pinto de mesquita neto
+2018|josé raimundo da silva
+2019|francisco william pereira do vale
+2020|iranildo rodrigues duarte
+2021|francisco santiago duarte de lima
+2022|antonio leomar vieira faustino
+2023|tonicezio nogueira soares
+2024|francisco gecivan rodrigues da silva
+2025|antonio jose vasconcelos silva
+2026|marcos lira do nacimento
+2027|mateus rodrigues da silva
+2028|arquimedes lira lemos
+2029|francisco pereira de carvalho
+2030|ufcg
+2031|francisco alves moreira
+2032|sebastião ferreira
+2033|lucilane souza da silva
+2034|helena alves  pereira lima
+2035|antonio gonçalves oliveira
+2036|carlos henrique leite de lima
+2037|josé renildo de souza rabelo
+2038|dilamey neres beserra
+2039|otácilio henrique oliveira neto
+2040|arthur saldanha bandeira
+2041|manoel machado bezerra
+2042|scarlett horara de souza brígido
+2043|chirlene nunes da silva
+2044|expedito diógenes filho
+2045|antonio ivanio de negreiros
+2046|antonio adolfo silva freitas
+2047|danuzio pinheiro barreto
+2048|sérgio lemos júnior
+2049|virginia dolores machado de lima
+2050|rafael guedes borges
+2051|pedro victor diogenes pimenta
+2052|francisco antonio da silva
+2053|damiao fernandes bandeira
+2054|raimundo eudivan da silva
+2055|associaão comunitária do santa cruz do banabuiu
+2056|antonio vilson da silva
+2057|lourival rodrigues teixeira
+2058|antonio francisco henrique andrade
+2059|francisco samoel vitoriano de souza
+2060|pedro paulo da silva
+2061|francisco iriney alves ferreira
+2062|isaac barbosa costa
+2063|francieudo de souza barbosa
+2064|antonio sebastiao lira costa
+2065|antonio milton moreira da silva
+2066|astor wilson holanda nunes
+2067|josias moreira de souza
+2068|fernando marques silva
+2069|cleiton rodrigues de matos
+2070|antonio elinaldo ferreira da silva
+2071|evandro lourenco de lima
+2072|tam
+2073|antonio francisco de oliveira
+2074|geova pereira do nascimento
+2075|luismar ferreira euclides
+2076|alexandre magno pedrosa martins
+2077|genival rodrigues da silva
+2078|ascaf
+2079|jose alves paulo
+2080|francisco jackson morais bezerra
+2081|ascaf
+2082|vanderlei de avelino brito
+2083|vanderlei oliveira almeida
+2084|francisco jader morais de queiroz
+2085|francisco fábio peixoto bandeira
+2086|erminio almeida de campos
+2087|audisio alves paulo
+2088|josé pinheiro de souza neto
+2089|jaguarleite
+2090|davi da silva freitas
+2091|luís jerry carneiro
+2092|francisco matheus de lima pimenta
+2093|mizael bezerra silva
+2094|vitembergue nogueira silva
+2095|iozanildo peixoto barreto
+2096|núbia maria andrade silva
+2097|maria eunice da silva
+2098|prefeitura nova candelária 
+2099|rosa maria alexandre da silva
+2100| secretaria de agricultura pecuária e recursos hídricos de morada nova
+2101|francisco thiago jerónimo lima
+2102|gladson bezerra de oliveira
+2103|francisco talvanes raulino
+2104|josé evando teixeira
+2105|marcos suel moreira da silva
+2106|edinardo de oliveira mota
+2107|sebastiao albanir siqueira silva
+2108|eldomar mota oliveira
+2109|josé da silva fernandes
+2110|jurandi souza santana
+2111|antonio moreira de souza
+2112|raimundo façanha de oliveira filho
+2113|associaçao dos bovinocultores da regiao de mulungu - abrm
+2114|abdoral luiz do nascimento
+2115|antonio melo matos 
+2116|antonio valderi pereira ferreira
+2117|maria elina rodrigues vieira
+2118|antonio alberto de oliveira barros
+2119|ministerio do desenvolvimento regional -mdr
+2120|thamires borges veiga
+2121|convales
+2122|acqua ambiental solucoes integradas eireli
+2123|claudia maria couto
+2124|nivardo nepomuceno sobrinho
+2125|maria eduarda ferreira almada
+2126|anp
+2127|jose humberto rodrigues pinheiro
+2128|renata maria alves coutinho campero
+2129|marcos vinicius aquino de souza
+2130|ministerio do desenvolvimento regional -mdr
+2131|jardeson lima mendonça
+2132|britvic
+2133|gerlan ferreira nunes
+2134|virgilio paiva de ssousa
+2135|nacelio pereira da silva
+2136|tiago da silva barros
+2137|antonio de sousa e silva
+2138|antonia francisca de matos
+2139|antonio carlos oliveira de sousa
+2140|antonio da costa sales
+2141|antonio lopes ferreira
+2142|antonio ribeiro barros
+2143|francisco wilio gomes mariano
+2144|antonio tasso da silva alexandre
+2145|aurivan xavier barroso
+2146|marcos ferreira da silva
+2147|francisco das chagas barros
+2148|antonio gilvan inacio sales
+2149|jose jardel de sousa
+2150|eloi dyeme do nascimento lemos
+2151|erasmo costa de almeida
+2152|evaldo vieira
+2153|fabio severo de oliveira
+2154|francisco arlindo alves de frança
+2155|francisco gilmario dos santos mesquita
+2156|juliana da silva rodrigues
+2157|francisco almir borges rodrigues junior
+2158|francisco almir borges rodrigues
+2159|antoniel barbosa barros
+2160|francisco de assis da silva ribeiro
+2161|francisco olavo paiva viana junior
+2162|osvaldina pereira da silva
+2163|gesiel martins medeiros
+2164|mateus gomes da silva
+2165|francisco gerlanio de freitas
+2166|antonio filipe matias costa
+2167|alan dos santos severo
+2168|alonso dos santos severo
+2169|rodrigo da silva teixeira
+2170|paulo roberto barro
+2171|expedito ferreira rodrigues
+2172|ana karoline alves pereira 
+2173|marcos makeison moreira de sousa 
+2174|paulo barbosa dos santos
+2175|gabriel lopes da silva junior
+2176|isaias dos santos sousa
+2177|jose renato rodrigues do nascimento
+2178|antonio dos santos sousa
+2179|jose sergiane alves de brito
+2180|jose werlon barbosa costa
+2181|julio cesar paiva almeida
+2182|julio cesar severo oliveira
+2183|lauro carneiro de oliveira neto
+2184|marcos antonio pereira germano
+2185|marcos augusto da silva
+2186|maria aldenisa araujo soares
+2187|mauro eugenio alves de sousa
+2188|raimundo ferreira filho
+2189|wesley lucena ribeiro
+2190|mateus ilan severo
+2191|pedro damião severo
+2192|beatriz mariano de oliveira
+2193|janio clecio santos silva
+2194|jeovane 
+2195|paulo lopes de oliveira filho
+2196|salviano simão da silva
+2197|jucelio gomes de oliveira
+2198|rosa adélia bomfim de almeida
+2199|elizane da silva sousa gomes
+2200|claudio roberto mesquita leitão
+2201|antonio raimundo gomes de mesquita
+2202|alice gomes siqueira
+2203|maria lorrane saldanha ferreira
+2204|antonio francisco furtado bezerra
+2205|neide moreira siqueira de mesquita
+2206|thales rodrigues santos
+2207|francisco ediberto batista de almeida
+2208|prefeitura municipal de união dos palmares
+2209|francisco hildo oliveira dos santos
+2210|francisco mateus oliveira leitao
+2211|angelo wilgson de oliveira
+2212|catarina pinto leitao
+2213|jose bezerra da silva filho
+2214|francisco glaudenir torres da silva
+2215|francisco marcelo de carvalho araujo
+2216|anonio jose pinho
+2217|francisco venicio ferreira de sousa
+2218|antonio de padua moura de sousa
+2219|geovana andrade gonçalves 
+2220|nelson braga de albuquerque 
+2221|talvanes cruz de araújo
+2222|ednelson cupertino de araújo 
+2223|keila maria pinto da silva 
+2224|maria quitéria guedes 
+2225|josé everaldo barbosa
+2226|ana beatriz zefirino dos santos 
+2227|renaldo floriano dos santos 
+2228|jesival clemente dos santos
+2229|maria islayne silva dionisio
+2230|associação comunitária nossa senhora aparecida
+2231|agriflorestal
+2232|clênio da silva santana 
+2233|allany beatriz vieira de oliveira 
+2234|elisangela vanderlei da silva 
+2235|prefeitura municipal de palestina - alagoas
+2236|maria simone monteiro da silva 
+2237|givanildo clemente dos santos
+2238|secretaria municipal de  agricultora pesca 
+2239|divina pastora 
+2240|secretaria de agricultura de rio largo
+2241|reginaldo da silva
+2242|gabriel alves  da silva
+2243|lívio kelver martins da silva
+2244|maykon viana santos 
+2245|silvan bento dos santos
+2246|josé damião de melo silva
+2247|antônio moreira neto
+2248|márcia rodrigues de araújo silva 
+2249|associação de desenvolvimento comunitário dos produtores  rurais do sitio algodão zinho 
+2250|alberto pereira de lucena 
+2251|jonathas santana
+2252|francisco da silva costa
+2253|antonia claudia mesquita
+2254|paulo andre alves
+2255|jose jaime barbosa
+2256|benicio medeiros de sousa
+2257|francisco bezerra peixoto
+2258|francisco roseni do nascimento
+2259|jorge luis pinho barros
+2260|maria da conceição da silva bispo
+2261|geovânny santos farias 
+2262|resenalva dos anjos  de melo 
+2263|danyel lima da silva 
+2264|josé aparecido silva de oliveira 
+2265|jose leilson de souza dos santos
+2266|sergio alves dos santos
+2267|maria de fatima farias dos santos
+2268|francisco dimas leitao
+2269|associação cunitária alto vermelho novoalto vermelho novo
+2270|paulo henrique andrade da costa
+2271|banco do nordeste do brasil 
+2272|antonia irian vieira loiola custódio 
+2273|joel martins de sousa júnior  
+2274|antônio alberto lima rodrigues 
+2275|everaldo almeida dos santos
+2276|etevaldo almeida dos santos
+2277|josé antônio souto cavalcante
+2278|francisco antonio martins de oliveira
+2279|firmino valentino de sousa martins
+2280|francisco antônio da costa almeida 
+2281|jose joaquim sampaio
+2282|jose rodrigues pereira
+2283|jose mauro rodrigues cunha
+2284|maria evelma de paiva ferreira
+2285|cicero rodrigues da costa
+2286|francisco clebio santana 
+2287|moacir rodrigues de souza 
+2288|gonçalo geremias veras
+2289|antonio gilson araujo maia
+2290|francisco lucas dias ribeiro
+2291|jose do vale lopes
+2292|francisca de fatima de andrade sales
+2293|juraci viana pereira do nascimento
+2294|adriano josé do nascimento oliveira
+2295|francisca micaeli ferreira carvalho
+2296|marcos antonio do nascimento
+2297|antonio tertuliano de pinho
+2298|maria regina do nascimento
+2299|antônio rodrigo sabino chaves
+2300|raimundo gleidson alves da costa 
+2301|francisco silva da costa
+2302|alice sabino chaves lima
+2303|francisco moacir lima neto 
+2304|isaura maria madeira nunes
+2305|samuel menezes de castro
+2306|fetarn - federação dos trabalhaodores rurais agricultores e agricultoras familiares do rio grande do norte
+2307|jefferson pereira caldas dos santos
+2308|associação instituto terroá
+2309|eraldo messias da silva
+2310|joab florentino da silva
+2311|techne engenheiros consultores
+2312|oberdan fellypy barbosa de lima
+2313|carlos antonio pará barbosa da silva
+2314|associação de desenvolvimento comunitário da comunidade de maretas
+2315|arlindo sousa 
+2316|clenio lopes de freitas 
+2317|antônio gefferson alves lima 
+2318|enoca alves pereira 
+2319|luciano bezerra 
+2320|gonçalo alves de oliveira
+2321|ayala macedo carige
+2322|antonio pereira alcantara
+2323|rafael da cunha santos
+2324|sudam
+2325|roberto de jesus
+2326|ana clara lima da silva
+2327|tiago de araujo maciel
+2328|valdeci de sousa lima
+2329|antonio evandro pereira
+2330|joao pereira filho
+2331|espaço multiplicidade escritório colaborativo
+2332|prefeitura municipal de mauriti
+2333|antônio dirceu carlos diniz
+2334|associação comunitária sitio labirinto
+2335|euziane vieira dantas
+2336|alcides moreira almeida
+2337|francisco arnou de carvalho
+2338|aldeci carlos de sousa
+2339|jose marques de menezes
+2340|francisco aires neto
+2341|joel correia lima
+2342|cecilia teixeira almeida martins
+2343|antonio jader correia
+2344|marisa andrade severino
+2345|antonio alexandre de menezes
+2346|associação comunitária do sitio catolézinho e canada
+2347|maria jandira de carvalho
+2348|antonio erivardo de carvalho almeida
+2349|francisco francivaldo de carvalho
+2350|francisco antonio de almeida
+2351|antonio jucelino de carvalho
+2352|cicero neto de carvalho almeida
+2353|antonio ednardo de almeida
+2354|antonio roberto de carvalho alves
+2355|ronaldo de carvalho marques
+2356|jose torres de carvalho
+2357|luis antonio de almeida
+2358|braulio fernando mendes de almeida
+2359|associação comunitário santo antonio do distrito da carnaúba
+2360|francisco leandro mota freitas
+2361|francirlau da silva andrade
+2362|jose fernandes dos santos
+2363|olavo henrique de araújo
+2364|valdeci vieira da silva
+2365|leandro henrique de araújo
+2366|eliezer marques pedrosa neto
+2367|jose moreira pedrosa
+2368|valdenor gomes costa
+2369|prefeitura municipal de senhor do bonfim
+2370|evis carlos carneiro santiago
+2371|associação do desenvolvimento comunitário travessão dos gonçalves
+2372|francisca maria carnaúba da silva
+2373|jose flavio pinheiro
+2374|jose vilibaldo moreira
+2375|jose lucio da silva
+2376|celio fernandes de oliveira
+2377|antonio gelson neves de sousa
+2378|damiao pinheiro do santos
+2379|antonio itamar pereira
+2380|antonio jucivaldo de sousa teixeira
+2381|jose claudio pereira
+2382|moto na mão
+2383|moto na mão
+2384|moto na mão
+2385|emidio nunes garcia
+2386|marcos maciel de carvalho marins 
+2387|marcelo nunes garcia
+2388|jose aldy torres da silva
+2390|joao da silva
+2391|antônio weskley de miranda portela
+2392|joao arturo
+2393|paulo henrique soares portela
+2394|francisco leite cavalcante
+2395|antonio francisco pires da rocha
+2396|antonia rodrigues teixeira
+2397|antonio vieira lino
+2398|antonio rodrigues de araújo
+2399|roberio gomes carneiro
+2400|raimundo reginaldo paulino
+2401|manoel andré araujo aragão
+2402|embrapa caprinos e ovinos
+2403|fundação bailon lopes carneiro 
+2404|josé leite sales
+2405|lelma maria
+2406|cícero marques braz
+2407|ana vieira sales
+2408|francisco de assis lima 
+2409|deusanir nascimento sousa
+2410|tiago nogueira oliveira 
+2411|prefeitura municipal de marituba
+2412|jose ednes de sousa do nascimento
+2413|antonio george medeiros de oliveira
+2414|renato pessoa e melo filho
+2415|raiele cavalcante da silva
+2416|antônio valdilson cosme da silva
+2417|antônio rosálio marinho verçosa
+2418|franco edson da silva 
+2419|alisson lima de melo
+2420|prefeitura municipal de serra talhada
+2421|jose cassio lima da silva
+2422|associação do desenvolvimento comunitário de boa vista
+2423|antonio evandro lima vieira
+2424|geiflan vital de almeida
+2425|claudiner marcos cavalcante
+2426|onesmo marcos cavalcante
+2427|antonio haroldo alves ivo
+2428|mizael cavalcante pessoa
+2429|jose pereira de lima
+2430|antonio agildo lima vieira
+2431|luciana godinho nery gomes
+2432|valdir paulino vieira
+2433|francisco cesar freitas aderaldo
+2434|antonio ferreira ivo
+2435|francisco martins neto
+2436|josimar ricarte de araujo
+2437|antonio carlos nunes
+2438|francisco neyrismar feitosa de olivieira
+2439|jose taumaturgo moraes andrade 
+2440|antonio alves de oliveira 
+2441|aldeido souza da silva
+2442|antonio aurimar valdivino marques 
+2443|rutier nunes de araujo 
+2444|raimundo jose rolim tavares
+2445|kayky ferreira lacerda
+2446|israel oliveira sales
+2447|josé lacerda loiola
+2448|valdemir de brito olegario 
+2449|mauro alves da silva 
+2450|miguel gonçalves de melo
+2451|francisco arnaldo coutinho
+2452|jose wilson vieira coutinho
+2453|francisco assis gonçalves silva
+2454|jose ocivan jacinto de andrade 
+2455|antônio carlos bezerra cavalcante
+2456|associação comunitaria da santa quiteria no municipio de mombaça-ce
+2457|antonio rodrigues pinho
+2458|vanderlê oliveira neves
+2459|pedro henrique de sousa
+2460|francisco eloilson de lima
+2461|joao marques brasil
+2462|jose salmy rodrigues de sousa
+2463|aldisio lopes de paiva
+2464|maria da gloria almeida alencar
+2465|francisco antonio pamplona
+2466|antonio anacleto costa junior
+2467|telciano braga da silva
+2468|isac gabriel abrahao bomfim
+2469|jose auristenio munie leitão
+2470|francisco gomes do amaral
+2471|antonio gomes muniz
+2472|luís gomes bezerra
+2473|antonio lucivaldo de sousa
+2474|jose iraldo filho
+2475|joãoo victorgalvão do carmo
+2476|alan oliveira da silva
+2477|maria lidiane sousa barbosa
+2478|felicio gomes de azevedo
+2479|paulo deladier cazuza pinheiro
+2480|j0sé donilton freire galdino
+2481|associação comunitaria são francisco sitio açudinho
+2482|francisco jose dantas araujo
+2483|eduardo fragoso braga
+2484|jose adalmir magalhas fragoso
+2485|alan david marques
+2486|roberto barbosa de lima
+2487|vanildo marques de sa
+2488|marcos tadeu lopes benevides filho
+2489|antonio domingos sa neto
+2490|antonio carlos marques pinto
+2491|manoel crispin de freitas
+2492|francisco josue marques
+2493|jose americo de almeida
+2494|cooceaf - cooperativa cearense da agricultura familiar
+2495|antonio torres magalhaes
+2496|jaechon do nascimento arlindo
+2497|antonio anacleton costa junior
+2498|francisco matias de morais
+2499|francisco aires da silva
+2500|frankly gomes souza
+2501|bruno eloio alves pereira
+2502|jose costa da silva
+2503|francisco moises de abreu
+2504|francisco elton alves da costa
+2505|maria luiza da conceição
+2506|jose laerton de freitas
+2507|djacir gomes ribeiro barros 
+2508|damasio dos anjos
+2509|ernando carlos de oliveira
+2510|joão de deus soares de andrade
+2511|enoque rodrigues da costa
+2512|ana meire araujo anchieta
+2513|nascimento rosendo sales
+2514|alessandra barbosa da silva rodrigues
+2515|adriano de souza silva
+2516|francisco de souza jales
+2517|leandro torquato jales
+2518|ricardo alves araujo
+2519|antonio vieira torquato
+2520|antonio venâncio sobrinho
+2521|antônio valdemir de sousa holanda
+2522|filipe mota da silva
+2523|bruno mateus da silva
+2524|ismael jales melo
+2525|josé aldene sousa oliveira
+2526|ass. dos moradores da região da serra 
+2527|antonio evaldo alves 
+2528|luis oliveira valle
+2529|cleyton adriano mendes de oliveira 
+2530|valdizar alves de oliveira
+2531|lucas danyllo de moura pessoa 
+2532|antonio soares pedrosa
+2533|jose ramilson costa freitas 
+2534|francilene alves da assunção
+2535|euclides alves de amorim
+2536|valnicy alves cavalcante 
+2537|raquel maria viana barros
+2538|luis severino dos santos 
+2539|luiz ferrreira dos santos 
+2540|alberto gonçalves lopes
+2541|jose martins da silva 
+2542|cicero martins cavalheiro 
+2543|leonel rodrigues neto
+2544|antoni cleofes noronha leite 
+2545|rodrigo de andrade rodregues 
+2546|alvino furtado de castro
+2547|roberio matos de freitas 
+2548|cicero alves bezerra 
+2549|francisco henrique e ferreira pinto
+2550|antonio elicio alves ferreira
+2551|maria josé lima fernandes
+2552|sara pereira de matos
+2553|antonio cicéro soares da silva
+2554|antonio marcos alves de oliveira
+2555|antonio wilton de sousa
+2556|valderi alves gonçalves
+2557|genival abreu de araujo
+2558|idevan barreto dos santos
+2559|ricardo juca bezerra
+2560|daniel balbino da silva
+2561|jose albuquerque fernandes
+2562|roberto ferreira da silva
+2563|jose aderlan lemos do amaral
+2564|manoel alves de lima
+2565|antonio renato patricio
+2566|antonio juca barroso
+2567|jose aurelio cruz
+2568|auri arruda rebouças
+2569|roberto sergio ferreira simeao
+2570|josé ivan mayer de aquino
+2571|josé ivan mayer de aquino
+2572|douglas lourenço chaves
+2573|claudio gonçalves lavor 
+2574|antonio lacerda chaves da silva 
+2575|raimundo josé bezerra
+2576|raimundo osterne bezerra
+2577|raimundo cesar oliveira silva filho
+2578|alysson rangel raulino nobre
+2579|jose diomar raulino
+2580|manoel everardo maia lemos
+2581|francisco robuan de oliveira
+2582|pedro paulo neto
+2583|joao francisco de oliveira granja
+2584|juscelino jardel uchoa da silva
+2585|diana ferreira neco silva
+2586|jose nivaldo da silva
+2587|eden jenklins rabelo silva
+2588|carlos pereira de oliveira
+2589|abenair saraiva de oliveira gabaglio
+2590|francisco frankleyton nogueira maia
+2591|raimundo ezio cavalcante andrade
+2592|jose guerreiro belmino
+2593|jose moacir de lima
+2594|jose otavio da costa
+2595|jose erasmo cavalcante de andrade
+2596|francisco oscaciano oliveira andrade
+2597|francisco edilson cavalcante andrade
+2598|maria de fatima girao
+2599|kelvio felipe silva neres
+2600|jose elieser rodrigues bezerra
+2601|paulo victor de almeida rebouças
+2602|jose evilanio brito alves
+2603|celso soares lopes
+2604|francisco jose chaves leitao
+2605|francisco elison alves da silva
+2606|francisco gomes rodrigues
+2607|francisco gomes pereira 
+2608|antonio alves diniz
+2609|ricardo elesbão alves
+2610|marcelo sobral
+2611|deyvison de souza silva
+2612|delan pereira de souza
+2613|raimundo pereira da costa
+2614|fabio leite vieira
+2615|maria do carmo gomes duarte
+2616|antonio macedo de oliveira
+2617|antonio wilson macedo de oliveira
+2618|associação da comunidade quilombola e indígena gibirié de são lourenço 
+2619|jose miguel martins veloso
+2620|agorros agroindustrial ltda
+2621|werlei alecrim teixeira 
+2622|joão bastos neto
+2623|cecília machado de oliveira 
+2624|valmor sena silva da paixão 
+2625|fasil comércio e serviços ltda
+2626|antonio rocha de almeida barros
+2627|julio cesar farias freitas 
+2628|milton cesar de sousa costa
+2629|joaquim nunes mendonça
+2630|joão borges de oliveira
+2631|luzirene da silva oliveira
+2632|cleunice oliveira da silva
+2633|francisco de assis oliveira neto
+2634|aldanilo oliveira da silva
+2635|luiz edson de oliveira
+2636|jose sebastião de oliveira
+2637|eroaldo oliveira borges
+2638|luiz lopes de oliveira
+2639|ronelio de oliveira
+2640|jose ronaldo gonzaga de oliveira
+2641|antonio claudemir gonzaga de oliveira
+2642|alzemir gonçalves
+2643|marcos alberto alves
+2644|marcos george de albimquerque
+2645|sebastião anailtom ferreira
+2646|francisco dorisvaldo vieira
+2647|açaí on
+2648|renato francisco chaves
+2649|prefeitura municipal de boa vaigem
+2650|raimundo renato de souza
+2651|josias de sousa rodrigues
+2652|antonio jose mesquita de sena
+2653|jose valfriso de sousa
+2654|antonio chaves de sousa
+2655|edilsin chaves de sousa
+2656|francisco vinicio mesquita mendes
+2657|josias de sousa rodrigues
+2658|jose valfriso de sousa
+2659|francisco macedo de oliveira
+2660|francisco junior pereira macedo
+2661|jnmel
+2662|antonio edinho martins da silva
+2663|jairon severo vieira
+2664|joacacio rodrigues costa
+2665|jose arnaldo severo filho
+2666|maria enede martins meneses neto
+2667|reginaldo juca bezerra
+2668|tarcisio francalino da silva
+2669|wilame mesquita severo
+2670|giovana matos almeida
+2671|joão bosco facundo severo
+2672|carlos eliardo ferreira de souza 
+2681|francisco pereira almeida
+2684|antonio de souza gomes
+2691|davi ribeiro costa 
+2692|antonio valdenor de araujo
+2695|francisco willian soares oliveira
+2696|jose maria pinto de sousa
+2698|flavio rodrigues justino
+2700|ricardo rodrigues facundo
+2703|francisco vieira de sousa 
+2704|antonio farias fonseca 
+2708|cicero nunes de oliveira 
+2709|ednesio lima de oliveira 
+2710|francisco lobo facundo
+2711|francisco argentino lima 
+2712|francisco do vale neto
+2713|helio edilson batista silva 
+2714|ivanildo martins de sousa 
+2715|jardel oliveira de sousa 
+2716|aline vieira
+2717|joão alzelito rodrigues nobre
+2718|nandison martins m.sousa
+2719|rafael oliveira brasil
+2720|reginaldo lima de sousa
+2721|vilamar oliveira do vale 
+2722|valdinar rodrigues mesquita 
+2723|antonio eduardo martins maia
+2724|antonio leandro barbosa de sousa
+2725|claudimiro frança de oliveira pinho
+2726|rodrigo fernando maule
+2727|antonio jordan de sousa veras
+2728|antônio fred gomes fernandes
+2729|aloizio israel domingos borges
+2730|josé nilton mesquita de sousa sena
+2731|renato mesquita soares
+2732|adriano de sousa santiago 
+2733|antonio telles camurça cavalcante
+2734|francisco lucielio de carvalho 
+2735|francisco pereira almeida
+2736|jose eliardo de melo
+2737|rogerio gomes de sousa
+2738|valdeci rodrigues de aquino
+2739|vanderilo barbosa severo
+2740|joao galberto de carvalho
+2741|antonio raquel freire de andrade
+2742|júlio cesar gonçalves de souza
+2743|duetsystems ltda
+2744|cristian do valle simão stoenica
+2745|ademir de almeida santos
+2746|reginaldo alves de sousa
+2747|cristiana alves de sousa
+2748|maria helena castro lima
+2749|josimar bernardo da silva
+2750|francisco eliesio da silva gomes 
+2751|francisco chaves de carvalho
+2752|guilherme coelho britto
+2754|frederico nunes do pranto filho
+2755|maria julieta martins araujo 
+2756|paulo andré alves 
+2757|antonio gilmario barros paulino
+2758|francisco rodrigues de souza
+2759|carlos alberto alves barros
+2760|jucélio rodrigues de souza
+2761|mauro pereira de lima
+2762|deyvison de souza silva
+2763|deyvison de souza silva
+2764|juraceu rodrigues de souza
+2765|antônio cristovam de souza
+2766|luseiro silva cunha
+2767|deuzimar oliveira diolindo
+2768|antonio aureliano oliveira de olinda
+2769|manoel oliveira  barros
+2770|francisco de olinda de sousa
+2771|josé girlan melo sousa
+2772|izaquiel fernades de sousa 
+2773|antônio gilvan teixeira
+2774|ivaldi macedo de moura
+2775|francisco estrela da silva
+2776|josé alves de araújo
+2777|francisco de assis carneiro da silva filho
+2778|antonio diêgo teixeira da sillva
+2779|antonio araujo sales
+2780|evando pereira de oliveira
+2781|francisco andre de lima neto
+2782|francisco alves moreira
+2783|francisco carlos da mota
+2784|alex da silva sousa
+2785|antonio francisco cavalcante da silva
+2786|jose nilton barbosa
+2787|alfredo pereira júnior
+2788|emerson felix freitas
+2789|valdeci luis de sousa
+2790|marileide carolina de lima
+2791|everaldo alves de oliveira
+2792|joana barboza da silva
+2793|francisco ilderlan alves da silva
+2794|maria erlânia oliveira da silva
+2795|bruno oliveira sousa
+2796|pietro da silva sales
+2797|antonio alves da silva
+2798|paulo henrique teixeira da silva
+2799|edinaldo gomes da silva
+2800|reginaldo duarte brandao
+2801|maria lucelia de sousa oliveira
+2802|gonçalo gomes alencar
+2803|francisco fernandes chagas
+2804|antonio eladio de araujo
+2805|sanatiel holanda da silva
+2806|francisco josafa aires
+2807|luan oliveira da silva
+2808|washington bonfim duarte 
+2809|jânio cunha maciano
+2810|damião de souza oliveira
+2811|marcos rogerio dias de souza
+2812|kaio mateus da silva ferreira
+2813|antonio andeson silva santos
+2814|francisco josenias de moura
+2815|francisco eldevan de araujo do nasc
+2816|francisco de paulo bezerra peixoto
+2817|vicente josias junior
+2818|webester borges nogueira
+2819|antonia gomes lemos
+2820|pedro candido maciel neto
+2821|hernando lemos
+2822|paulo henrique de freitas peixoto
+2823|maria evandira de melo
+2824|francisco jean barreto de oliveira
+2825|kelvy nogueira de aquino
+2826|anderson kaique lima de souza
+2827|antonio aldir pereira saldanha
+2828|lourival honorio da conceição
+2829|edivaldo costa dos santos
+2830|jose waldei pereira beserra
+2831|jose edimilson magalhães garcia
+2832|francisco eliodoro dos santos
+2833|jose wesley da silva lobo
+2834|junior araujo cristino
+2835|josias rodrigues costa 
+2836|antonio alves costa 
+2837|jorge pereira de lima 
+2838|adriano ferreira da costa 
+2839|cícero delvir da rosa garcia 
+2840|rafael  carpes  alves 
+2841|joaquim de matos arrais
+2842|gilberto ananias mota 
+2843|ozanan alves feitosa
+2844|antonio tacito andrade
+2845|urias alves bezerra
+2846|carlos henrique de brito
+2847|welligton tadeu ramos de melo
+2848|antonio jair moraes
+2849|ednaldo moraes de oliveira
+2850|firmino alves de morais 
+2851|francisco de sousa agostinho
+2852|francisco aranha ferreira
+2853|cicero iranildo sousa ferreira 
+2854|pedro serafim de moura
+2855|inacio sousa ribeiro
+2856|francisco gonçalves de lima
+2857|frnacisca leide alves 
+2858|jose goncalves vieira
+2859|jaedson nogueira alves 
+2860|adegildo ferreira gonçalves 
+2861|geraldo francelino da silva 
+2862|antonio arenilson alves sousa
+2863|maurício gonçalves vieira
+2864|francisco fidelis de sousa 
+2865|cristian do valle simão stoenica
+2866|maria de lourdes de araujo 
+2867|mario gabriel jacobs boeira 
+2869|yuri nunes
+2870|samuel gonçalves de souza
+2871|ivan cavalcante de souza
+2872|francisco edmar ferreira de sousa
+2873|luis alberto linhares rufino 
+2874|ronaldo machado 
+2875|francisco soares de aragão neto
+2877|ateliê da terra
+2878|jose aberto alves do nascimento 
+2879|antônio arimatea bezerra de araújo 
+2880|naiane vargas landim
+2881|cooperativa agropecuaria dos produtores rurais integrados de caprinos e ovinos do nordeste
+2882|fox maquinas
+2883|fox maquinas
+2884|rozeane gomes da silva 
+2885|joão gomes da costa
+2886|ademir pereira lima
+2887|josé osvaldo pereira lima
+2888|reginaldo carneiro almeida
+2889|pedro rodrigues da silva 
+2890|marconio gomes brasil
+2891|antonio marcos aquino cavalcante
+2892|edilson vieira de sousa
+2893|francisco fabiano de jesus lima
+2895|patrício consultoria em ti ltda
+2896|claudete umbelina dos santos cardoso
+2897|maria isabel de araújo
+2898|gilmar da silva dos santos
+2899|mercado alvo 
+2900|maria isabel de araújo
+2901|luciano andré de aguiar pedrosa
+2903|julio cesar teixeira
+2904|jair vicente de oliveira
+2905|raimundo galdino de aquino junior
+2906|ministerio do desenvolvimento regional -mdr
+2907|ufcg
+2908|claudio de ceres
+2909|julia de goiás
+2910|associação comunitária dos apicultores do município de santa quitéria
+2911|adecotan
+2912|ministerio desenvolvimento regional
+2913|universidade federal do pampa
+2914|universidade federal de goiás
+2915|elouise lezo
+2916|eunice gutzeit
+2917|cj assessoria e consultoria
+2918|lincoln ribeiro braga
+2919|jair martins de freitas
+2920|carlos olavo lima
+2921|arbor oils of amazon comercio de oleos vegetais ltda
+2922|carlos cesar vieira da luz
+2923|crystiane peres
+2924|crystiane peres
+2925|vorondek engenharia ltda
+2926|universidade de brasília
+2927|milcy japiassu mendonça rocha 
+2928|maurilei reis
+2929|instituto federal de educação, ciência e tecnologia do ceará - ifce campus maranguape
+2930|instituto federal de educação, ciência e tecnologia do ceará - ifce campus maranguape
+2931|tiago batista cerqueira
+2932|pâmela priscila correia
+2933|aldilene chaves de oliveira
+2934|cooperativa da agricultura familiar
+2935|kelly jane correia cavalcante 
+2936|samara sousa de lima
+2937|cooperativa de trabalho brasileira de serviços empresariais
+2938|vitarque lucas paes coelho
+2939|flora pura
+2940|josé augusto lacerda fernandes
+2941|waldemiro alcantara da silva neto
+2942|universidade federal de goiás
+2943|veronica.korilio@sagres.org.br
+2944|raul josé de abreu sturari
+2945|xisto souza  júnior
+2946|instituto federal de educacao, ciencia e tecnologia do sertao pernambucano
+2947|jb agroambiental
+2948|antonio alex da costa justa
+2949|neobotânica
+2950|esg e tal ltda.
+2951|qatuan eco paisagismo
+2952|diego machado souza
+2953|mauricio de souza fanfa
+2954|josé marques de sousa 
+2955|edson pereira de avila
+2956|josé carlos de souza 
+2957|gildemar fernandes do nascimento
+2958|if baiano
+2959|francisco auricelio pereira de oliveira
+2960|simone noronha
+2961|acrisio oliveira de melo
+2962|sitio - o labirinto do fauno
+2963|gabriel de lima ferreira
+2964|gisele araújo bezerra
+2965|gisele araújo bezerra
+2966|berilo josé leão neto 
+2967|osmarino marques ferraz 
+2968|edson souza chaga
+2969|décio aparecido fernandes da silva
+2970|epaminondas bezerra da silva sobrinho
+2971|maria leonice de oliveira silva 
+2972|codevasf
+2973|sindicato rural de niquelândia
+2974|valerri da  cruz pessoa nobre
+2975|codese conselho de desenvolvimento economico, sustentavel e estrategico do df
+2976|maciel alves tavares 
+2977|maciel alves tavares 
+2978|vitarque lucas paes coelho
+2979|keven jhonata fernandes justino 
+2980|jardiana pereira fernandes 
+2981|suelem paixão silva 
+2982|neobotânica
+2983|mariana viana goncalves
+2984|mariana viana goncalves
+2985|cooperativa dos produtores agroextrativistas do bailique e beira amazonas- amazonbai 
+2986|serviço de apoio às micro e pequenas empresas do amapá 
+2987|cooperativa de alimentos da biodiversidade do amapá bio+açaí 
+2988|simone dias ferreira 
+2989|serviço nacional de aprendizagem industrial – senai-dr/ap
+2990|manoel de nazaré oliveira da silva 
+2991|amazon biofert
+2992|joselito santos abrantes 
+2993|ministerio da agricultura e pecuaria
+2994|terra viva consultoria ambiental
+2995|isaque barbosa e silva
+2996|tatiana mara de castro agostinho
+2997|tatiana mara de castro agostinho
+2998|earthworm foundation
+
+(2827 rows affected)
